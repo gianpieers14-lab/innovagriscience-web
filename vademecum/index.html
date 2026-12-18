@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vademécum Agronómico IAS</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"/>
+<meta name="author" content="Ing. Agr. Gianpieers Jeferson Ignacio Guevara">
+<meta name="claude:search" content="Vademécum Agronómico IAS de Innovagri Science, por el Ing. Agr. Gianpieers Jeferson Ignacio Guevara: material de estudio interactivo sobre ingredientes activos (insecticidas IRAC y fungicidas FRAC), plagas y enfermedades con fotos, ciclo biológico y ayuda para rotar modos de acción en arándano, palto, uva y mango del Perú. Incluye LMR de la UE, estructura química y toxicología.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{
+  --bg:#f2f7f4; --surface:#ffffff; --sunk:#e8f0ec; --ink:#10221d; --muted:#53655e; --line:#d3e0d9;
+  --brand:#0f5f5e; --brand2:#01963a; --brand-ink:#ffffff;
+  --warn:#a1580b; --good:#1f7a36; --bad:#b4371f;
+  --s-nervio:#e0531d; --s-crec:#3f8f1c; --s-resp:#1f68c0; --s-intes:#9a3fb0; --s-otros:#6b6f5a;
+  --s-amino:#0d8585; --s-senal:#d1307a; --s-lip:#8a6431; --s-pared:#b08400; --s-multi:#45526a;
+  --m-ia:#e0531d; --m-crop:#01963a; --m-nut:#0b8a8a; --m-pest:#1f68c0; --m-dis:#8a3fb0;
+  --shadow:0 1px 2px rgb(16 34 29/.06),0 4px 14px rgb(16 34 29/.07);
+  --f-display:"Archivo","Segoe UI",system-ui,sans-serif;
+  --f-body:"Inter","Segoe UI",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c1412; --surface:#14201c; --sunk:#1b2a25; --ink:#e2ece7; --muted:#9aaca4; --line:#26362f;
+  --brand:#5cc6b4; --brand2:#5ed38a; --brand-ink:#0c1412;
+  --warn:#f0a85a; --good:#7fd796; --bad:#f2876d;
+  --s-nervio:#f2895c; --s-crec:#8fcf62; --s-resp:#74aaf0; --s-intes:#d08fe6; --s-otros:#b3b69f;
+  --s-amino:#5fd3d1; --s-senal:#f28ab8; --s-lip:#cfab79; --s-pared:#e6c452; --s-multi:#aab8cc;
+  --m-ia:#f2895c; --m-crop:#5ed38a; --m-nut:#5fd0c8; --m-pest:#74aaf0; --m-dis:#d08fe6;
+  --shadow:0 1px 2px rgb(0 0 0/.3),0 4px 14px rgb(0 0 0/.25); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1412; --surface:#14201c; --sunk:#1b2a25; --ink:#e2ece7; --muted:#9aaca4; --line:#26362f;
+  --brand:#5cc6b4; --brand2:#5ed38a; --brand-ink:#0c1412;
+  --warn:#f0a85a; --good:#7fd796; --bad:#f2876d;
+  --s-nervio:#f2895c; --s-crec:#8fcf62; --s-resp:#74aaf0; --s-intes:#d08fe6; --s-otros:#b3b69f;
+  --s-amino:#5fd3d1; --s-senal:#f28ab8; --s-lip:#cfab79; --s-pared:#e6c452; --s-multi:#aab8cc;
+  --m-ia:#f2895c; --m-crop:#5ed38a; --m-nut:#5fd0c8; --m-pest:#74aaf0; --m-dis:#d08fe6;
+  --shadow:0 1px 2px rgb(0 0 0/.3),0 4px 14px rgb(0 0 0/.25); color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--brand2);outline-offset:2px}
+a{color:var(--brand)}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+/* ---- Barra superior ---- */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;text-align:left}
+.brand .logo{height:38px;width:auto;background:#fff;border-radius:8px;padding:2px 6px}
+.brand b{font:900 17px/1.05 var(--f-display);color:var(--brand)}
+.brand small{display:block;font:600 11.5px/1.2 var(--f-body);color:var(--muted)}
+.tabs{display:flex;gap:4px;margin-left:auto}
+.tab{display:flex;align-items:center;gap:7px;border:0;background:none;border-radius:999px;padding:9px 14px;font-weight:600;font-size:14.5px;color:var(--muted);min-height:44px}
+.tab .ic{font-size:18px;line-height:1}
+.tab:hover{background:var(--sunk);color:var(--ink)}
+.tab[aria-current="true"]{background:var(--tc);color:#fff}
+.theme{border:1px solid var(--line);background:var(--surface);border-radius:999px;width:40px;height:40px;font-size:17px;flex:none}
+@media (max-width:799px){
+  .tabs{position:fixed;left:0;right:0;bottom:0;margin:0;background:var(--surface);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;z-index:30;box-shadow:0 -4px 16px rgb(0 0 0/.08)}
+  .tab{flex-direction:column;gap:2px;font-size:11.5px;padding:6px 4px;border-radius:12px;flex:1;min-height:52px}
+  .tab .ic{font-size:21px}
+  .brand .logo{height:32px}
+  .brand b{font-size:15px}
+  body{padding-bottom:84px}
+  .theme{margin-left:auto}
+  .top{backdrop-filter:none;background:var(--surface)}
+}
+
+/* ---- Inicio ---- */
+.hero{margin:18px 0 0;border-radius:22px;overflow:hidden;color:#fff;background:linear-gradient(125deg,#0f5f5e 0%,#0b7a5a 45%,#01963a 100%);position:relative;box-shadow:var(--shadow)}
+.hero::after{content:"";position:absolute;inset:auto -60px -90px auto;width:320px;height:320px;border-radius:50%;background:rgb(255 255 255/.08)}
+.hero-in{position:relative;z-index:1;padding:28px 26px 24px;display:flex;flex-direction:column;gap:14px;max-width:780px}
+.hero .kick{display:inline-flex;align-self:flex-start;gap:8px;align-items:center;background:rgb(255 255 255/.16);border-radius:999px;padding:5px 12px;font-weight:600;font-size:13px}
+.hero h1{font-size:clamp(30px,5.4vw,52px);font-weight:900;letter-spacing:-.01em}
+.hero p{font-size:16px;opacity:.94;max-width:62ch}
+.hero .autorline{font-size:14.5px;opacity:1;margin-top:-6px}
+.gsearch{position:relative;max-width:620px}
+.gsearch input{width:100%;border:0;border-radius:14px;padding:15px 16px 15px 46px;font:16px var(--f-body);background:#fff;color:#10221d;box-shadow:0 6px 20px rgb(0 0 0/.18)}
+.gsearch .mag{position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:18px;color:#53655e}
+.gres{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--surface);color:var(--ink);border-radius:14px;box-shadow:0 12px 30px rgb(0 0 0/.22);overflow:hidden;z-index:5;max-height:60vh;overflow-y:auto}
+.gres button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+.gres button:hover,.gres button:focus-visible{background:var(--sunk)}
+.gres .thumb{width:40px;height:40px;border-radius:8px;object-fit:cover;flex:none;background:var(--sunk)}
+.gres small{display:block;color:var(--muted);font-size:12.5px}
+.stats{display:flex;flex-wrap:wrap;gap:10px 26px}
+.stats span{font-size:13.5px;opacity:.95}
+.stats b{display:block;font:900 28px/1 var(--f-display)}
+.stripes{display:flex;height:8px;position:relative;z-index:1}
+.stripes span{flex:1;background:var(--c)}
+
+.sec-title{display:flex;align-items:baseline;gap:10px;margin:28px 0 12px;flex-wrap:wrap}
+.sec-title h2{font-size:22px}
+.sec-title small{color:var(--muted);font-size:14px}
+.big3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.big{position:relative;display:flex;flex-direction:column;gap:6px;text-align:left;border:0;border-radius:20px;padding:20px;color:#fff;background:var(--c);min-height:150px;overflow:hidden;box-shadow:var(--shadow);transition:transform .15s}
+.big:hover{transform:translateY(-3px)}
+.big .em{font-size:40px;line-height:1}
+.big b{font:900 22px/1.1 var(--f-display)}
+.big small{font-size:14px;opacity:.95}
+.big::after{content:"→";position:absolute;right:18px;bottom:14px;font:800 24px var(--f-display);opacity:.8}
+.howto{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.step{background:var(--surface);border-radius:16px;padding:16px;display:flex;gap:12px;box-shadow:var(--shadow)}
+.step .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font:800 16px var(--f-display)}
+.step p{font-size:14px;color:var(--muted)}
+.step b{color:var(--ink);display:block;font-size:15px}
+
+/* ---- Controles ---- */
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 12px}
+.seg{display:inline-flex;gap:4px;background:var(--sunk);border-radius:14px;padding:4px}
+.seg button{border:0;background:none;padding:9px 16px;border-radius:11px;font-weight:700;font-size:14px;color:var(--muted);min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--c,var(--brand));color:#fff;box-shadow:0 2px 6px rgb(0 0 0/.15)}
+.search{flex:1;min-width:200px;max-width:460px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:16px var(--f-body)}
+.search:focus{border-color:var(--brand2);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:600;min-height:36px}
+.chip .dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed="true"]{background:var(--c,var(--brand));border-color:var(--c,var(--brand));color:#fff}
+.chip[aria-pressed="true"] .dot{background:#fff}
+.code{display:inline-grid;place-items:center;font:700 13px/1 var(--f-mono);min-width:42px;padding:6px 7px;border-radius:8px;background:var(--c);color:#fff;flex:none}
+.crumbs{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:14px;color:var(--muted);flex-wrap:wrap}
+.crumbs button{border:0;background:none;color:var(--brand);font-weight:600;padding:6px 0}
+
+/* ---- Grupos (mosaico) ---- */
+.sysrow{margin:20px 0 10px;display:flex;flex-direction:column;gap:4px;padding-left:12px;border-left:5px solid var(--c)}
+.sysrow h3{font-size:17px;color:var(--c)}
+.sysrow p{font-size:13.5px;color:var(--muted);max-width:80ch}
+.gtiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:10px}
+.gtile{position:relative;display:flex;flex-direction:column;gap:8px;text-align:left;border:0;border-radius:18px;padding:14px;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 92%,#000) 0%,var(--c) 60%,color-mix(in srgb,var(--c) 70%,#fff) 100%);color:#fff;min-height:132px;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;overflow:hidden}
+.gtile:hover{transform:translateY(-3px) rotate(-.4deg);box-shadow:0 10px 24px rgb(0 0 0/.18)}
+.gtile .gc{font:900 30px/1 var(--f-display)}
+.gtile .gn{font-weight:700;font-size:14px;line-height:1.25}
+.gtile .gx{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+.gtile .pill{background:rgb(255 255 255/.22);border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+.gtile::after{content:attr(data-n);position:absolute;right:-6px;top:-14px;font:900 74px/1 var(--f-display);opacity:.12}
+
+/* ---- Página de grupo ---- */
+.gbanner{margin-top:14px;border-radius:22px;padding:22px;color:#fff;background:linear-gradient(130deg,color-mix(in srgb,var(--c) 85%,#000),var(--c));display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow)}
+.gbanner .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.gbanner .bc{font:900 44px/1 var(--f-display);background:rgb(255 255 255/.18);border-radius:16px;padding:10px 16px}
+.gbanner h2{font-size:clamp(22px,3.6vw,30px)}
+.gbanner p{max-width:80ch;opacity:.95}
+.gfacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.gfacts div{background:rgb(255 255 255/.14);border-radius:12px;padding:10px 12px;font-size:14px}
+.gfacts b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;opacity:.85}
+
+/* ---- Tarjetas i.a. ---- */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:14px}
+.card{display:flex;flex-direction:column;text-align:left;background:var(--surface);border:0;border-radius:16px;padding:0;overflow:hidden;box-shadow:var(--shadow);transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card .cimg{background:#fff;height:120px;display:grid;place-items:center;border-bottom:4px solid var(--c);position:relative}
+.card .cimg img{max-height:108px;width:auto;max-width:92%}
+.card .cimg .code{position:absolute;left:10px;top:10px}
+.card .cimg .noimg{font-size:40px}
+.card .cb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px}
+.card .nm{font:800 16px/1.2 var(--f-display)}
+.card .sub{font-size:12.5px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.mv{font:700 11px/1 var(--f-body);padding:5px 8px;border-radius:999px;background:var(--sunk);color:var(--muted);white-space:nowrap}
+.mv.sist{background:color-mix(in srgb,var(--brand2) 20%,var(--surface));color:var(--ink)}
+.mv.trans{background:color-mix(in srgb,var(--s-resp) 18%,var(--surface));color:var(--ink)}
+.mv.riego{background:color-mix(in srgb,var(--s-lip) 20%,var(--surface));color:var(--ink)}
+.bee{font:700 11px/1 var(--f-body);padding:5px 8px;border-radius:999px;white-space:nowrap}
+.bee.h{background:color-mix(in srgb,var(--bad) 18%,var(--surface));color:var(--bad)}
+.bee.m{background:color-mix(in srgb,var(--warn) 18%,var(--surface));color:var(--warn)}
+.bee.l{background:color-mix(in srgb,var(--good) 18%,var(--surface));color:var(--good)}
+
+/* ---- Cultivos ---- */
+.croptiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:18px}
+.ctile{display:flex;align-items:center;gap:12px;border:2px solid transparent;border-radius:18px;padding:12px 14px;background:var(--surface);text-align:left;box-shadow:var(--shadow);min-height:70px}
+.ctile .em{font-size:34px;line-height:1}
+.ctile b{font:800 17px/1.1 var(--f-display);display:block}
+.ctile small{font-size:12px;color:var(--muted);font-style:italic}
+.ctile[aria-pressed="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+.ctile[aria-pressed="true"] small{color:#fff;opacity:.9}
+.ktabs{display:flex;gap:8px;margin:16px 0 4px;flex-wrap:wrap}
+.ktab{display:flex;align-items:center;gap:8px;border:0;border-radius:14px;padding:10px 16px;font:800 15px var(--f-display);background:color-mix(in srgb,var(--c) 14%,var(--surface));color:var(--c);min-height:46px}
+.ktab .n{background:var(--c);color:#fff;border-radius:999px;font:700 12px var(--f-body);padding:2px 8px}
+.ktab[aria-pressed="true"]{background:var(--c);color:#fff}
+.ktab[aria-pressed="true"] .n{background:#fff;color:var(--c)}
+.ghead{font:800 13px/1.2 var(--f-body);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:18px 0 0}
+
+/* ---- Tarjetas de plaga (foto) ---- */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:10px}
+.pcard{display:flex;flex-direction:column;text-align:left;background:var(--surface);border:0;border-radius:16px;padding:0;overflow:hidden;box-shadow:var(--shadow);transition:transform .15s}
+.pcard:hover{transform:translateY(-3px)}
+.pcard .ph{aspect-ratio:4/3;background:var(--sunk);position:relative;overflow:hidden}
+.pcard .ph img{width:100%;height:100%;object-fit:cover}
+.pcard .ph .none{position:absolute;inset:0;display:grid;place-items:center;font-size:44px}
+.pcard .kind{position:absolute;left:8px;top:8px;background:var(--c);color:#fff;font:700 11.5px var(--f-body);border-radius:999px;padding:4px 9px}
+.pcard .pb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;border-top:4px solid var(--c)}
+.pcard .pb b{font:800 15.5px/1.2 var(--f-display)}
+.pcard .pb i{font-size:13px;color:var(--muted)}
+.pcard .crs{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.pcard .crs span{font-size:11.5px;font-weight:700;background:var(--sunk);border-radius:999px;padding:2px 8px}
+.eltile .gc{font-size:34px}.eltile{min-height:118px}
+.eltile .ph{position:absolute;right:10px;top:10px;width:46px;height:46px;border-radius:12px;object-fit:cover;border:2px solid rgb(255 255 255/.7)}
+.ilist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:10px}
+.ncard .tg{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}.ncard .tg span{font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 8px;background:color-mix(in srgb,var(--c) 14%,var(--surface));color:color-mix(in srgb,var(--c) 75%,var(--ink))}
+.linkb{border:0;background:none;color:var(--m-nut);font-weight:700;padding:0;text-decoration:underline;font-size:inherit}
+.sen{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.sen.ok{background:color-mix(in srgb,#1a9a4a 16%,var(--surface));color:color-mix(in srgb,#1a9a4a 80%,var(--ink))}
+.sen.mid{background:color-mix(in srgb,#d9a400 20%,var(--surface));color:color-mix(in srgb,#9a6b00 85%,var(--ink))}
+.sen.no{background:color-mix(in srgb,#c0392b 15%,var(--surface));color:color-mix(in srgb,#c0392b 85%,var(--ink))}
+.senrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin-top:8px}
+.senrow>div{border-radius:12px;padding:10px 12px;background:var(--bg);border-left:5px solid var(--c)}
+.senrow i{font-size:12.5px}
+.blist{margin:6px 0 0;padding-left:20px}.blist li{margin:3px 0}
+.ncard{display:flex;flex-direction:column;gap:4px;text-align:left;background:var(--surface);border:0;border-left:6px solid var(--c);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow)}
+.ncard b{font:800 15px/1.2 var(--f-display)}
+.ncard small{color:var(--muted);font-size:13px}
+.empty{color:var(--muted);font-size:15px;padding:30px;text-align:center;background:var(--surface);border-radius:16px}
+
+/* ---- Hoja de ficha ---- */
+.sheet{position:fixed;inset:0;z-index:50;display:flex;justify-content:center;align-items:flex-end}
+.sheet[hidden]{display:none}
+.backdrop{position:absolute;inset:0;background:rgb(6 20 16/.55);backdrop-filter:blur(3px);animation:fade .2s}
+.panel{position:relative;background:var(--bg);width:100%;max-width:880px;height:94vh;height:94dvh;border-radius:22px 22px 0 0;display:flex;flex-direction:column;overflow:hidden;animation:up .25s cubic-bezier(.2,.8,.2,1);box-shadow:0 -10px 40px rgb(0 0 0/.3)}
+@media (min-width:800px){.sheet{align-items:center}.panel{height:90vh;border-radius:22px}}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+@keyframes fade{from{opacity:0}}
+.pscroll{overflow-y:auto;flex:1;overscroll-behavior:contain}
+.close{position:absolute;right:12px;top:12px;z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:rgb(0 0 0/.35);color:#fff;font-size:20px;backdrop-filter:blur(4px)}
+.fhead{background:linear-gradient(130deg,color-mix(in srgb,var(--c) 82%,#000),var(--c));color:#fff;padding:22px 60px 18px 20px;display:flex;gap:14px;align-items:center}
+.fhead .bc{font:900 26px/1 var(--f-display);background:#fff;color:var(--c);border-radius:14px;padding:12px 12px;min-width:68px;text-align:center}
+.fhead h2{font-size:clamp(22px,4vw,30px)}
+.fhead .sub{font-size:14px;opacity:.93;margin-top:4px}
+.fhero{position:relative;background:#000}
+.fhero img{width:100%;max-height:min(46vh,420px);object-fit:cover}
+.fhero .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(transparent,rgb(0 0 0/.8));color:#fff}
+.fhero .cap h2{font-size:clamp(22px,4vw,30px)}
+.fhero .cap .sub{font-size:14px;opacity:.93}
+.credit{font-size:11.5px;color:var(--muted);padding:6px 18px 0}
+.credit a{color:inherit}
+.ftabs{position:sticky;top:0;z-index:2;display:flex;gap:6px;padding:10px 64px 10px 14px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.ftabs button{flex:none;border:0;border-radius:999px;padding:9px 15px;font-weight:700;font-size:14px;background:var(--surface);color:var(--muted);min-height:42px;box-shadow:var(--shadow)}
+.ftabs button[aria-selected="true"]{background:var(--c);color:#fff}
+.fbody{padding:16px 18px 28px;display:flex;flex-direction:column;gap:14px}
+.box{background:var(--surface);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow)}
+.box>h3{font:800 15px/1.2 var(--f-display);color:var(--c);display:flex;align-items:center;gap:8px}
+.box p,.box li{font-size:14.5px}
+.struct{background:#fff;border-radius:14px;padding:8px;display:flex;justify-content:center}
+.struct img{max-height:230px;width:auto}
+.small{font-size:12.5px;color:var(--muted)}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:14px;margin:0}
+.kv dt{color:var(--muted);font-weight:600}
+.kv dd{margin:0;overflow-wrap:anywhere}
+.note{background:var(--sunk);border-radius:12px;padding:10px 12px;font-size:14px}
+.note.warn{background:color-mix(in srgb,var(--warn) 15%,var(--surface))}
+.note.crop{background:color-mix(in srgb,var(--m-crop) 13%,var(--surface))}
+.expl{display:flex;flex-direction:column;gap:8px;font-size:14px}
+.expl div{display:flex;gap:10px;align-items:baseline}
+.expl .mv{flex:none}
+.mrl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mrl div{background:var(--sunk);border-radius:12px;padding:8px 10px;display:flex;flex-direction:column;gap:2px}
+.mrl small{font-size:11.5px;color:var(--muted);font-weight:700}
+.mrl b{font:700 15px/1.2 var(--f-mono)}
+.mrl div.risk{background:color-mix(in srgb,var(--bad) 15%,var(--surface))}
+.mrl div.risk b{color:var(--bad)}
+.mrl div.ok{background:color-mix(in srgb,var(--good) 14%,var(--surface))}
+@media (max-width:520px){.mrl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ichip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:13.5px;font-weight:600}
+.ichip:hover{border-color:var(--c,var(--brand))}
+.ichip .code{min-width:30px;font-size:11px;padding:3px 5px;border-radius:999px}
+.rot{background:linear-gradient(135deg,color-mix(in srgb,var(--m-pest) 16%,var(--surface)),color-mix(in srgb,var(--brand2) 12%,var(--surface)));border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.rot label{font:800 16px var(--f-display)}
+select{font:16px var(--f-body);padding:11px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%;width:100%}
+.optg{background:var(--surface);border-radius:14px;padding:12px;border-left:6px solid var(--c);display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);transition:opacity .2s}
+.optg.no{opacity:.45}
+.optg h4{font:800 14px/1.3 var(--f-body);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.optg .code{min-width:36px;font-size:11.5px;padding:5px}
+.opt{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--sunk);border:0;border-radius:10px;padding:8px 10px;text-align:left}
+.opt:hover{background:color-mix(in srgb,var(--c) 14%,var(--surface))}
+.opt .nm{font-weight:700;font-size:14.5px;margin-right:4px}
+.badge{font:800 11.5px/1 var(--f-body);padding:5px 9px;border-radius:999px}
+.badge.no{background:var(--bad);color:#fff}
+.badge.si{background:var(--good);color:#fff}
+.lastrow{display:flex;gap:8px}.lastrow input{flex:1;font:16px var(--f-body);padding:11px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}.lastrow .go{border:0;border-radius:12px;background:var(--m-pest);color:#fff;font-weight:800;padding:0 18px}
+.dxgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.dxcard{background:var(--surface);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.dxcard .ph{aspect-ratio:16/10;background:color-mix(in srgb,var(--c) 16%,var(--surface));position:relative;overflow:hidden}
+.dxcard .ph img{width:100%;height:100%;object-fit:cover}
+.dxcard .ph .none{position:absolute;inset:0;display:grid;place-items:center;font-size:46px}
+.dxcard .els{position:absolute;left:8px;top:8px;display:flex;gap:4px;flex-wrap:wrap}
+.dxcard .els span{background:var(--c);color:#fff;font:800 12px var(--f-body);border-radius:999px;padding:4px 10px}
+.dxcard .db{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--c)}
+.dxcard .sy{font:700 15px/1.3 var(--f-display)}
+.dxcard .ca{font-size:13.5px;color:var(--muted)}
+.dxcard .ca b{color:var(--ink)}
+.credit0{font-size:11px;color:var(--muted)}
+.credit0 a{color:inherit}
+.next{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
+.md{display:flex;flex-direction:column;gap:8px;font-size:14.5px}
+.md ul,.md ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:3px}
+.md blockquote{margin:0;padding:8px 12px;border-left:4px solid var(--c);background:var(--sunk);border-radius:0 10px 10px 0}
+.md h4{font-size:15px;color:var(--c);margin-top:4px}
+.tw{overflow-x:auto;border-radius:12px;border:1px solid var(--line)}
+.tw table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:420px}
+.tw th{background:var(--c);color:#fff;text-align:left;padding:8px 10px;font-weight:700}
+.tw td{padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}
+.tw tr:nth-child(even) td{background:color-mix(in srgb,var(--sunk) 60%,transparent)}
+.cyc{display:flex;flex-direction:column;gap:0;position:relative}
+.cstep{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding-bottom:14px;position:relative}
+.cstep::before{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:color-mix(in srgb,var(--c) 35%,transparent)}
+.cstep:last-child::before{display:none}
+.cstep .dotn{width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font:900 17px var(--f-display)}
+.cstep b{font:800 15px/1.2 var(--f-display);display:block;margin-top:2px}
+.cstep .w{font-size:13.5px;color:var(--muted)}
+.cstep .t{font-size:14px;margin-top:2px}
+.cropsel{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.legal{font-size:12.5px;color:var(--muted)}
+.srcs{font-size:13.5px;margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+
+footer{margin-top:40px;background:var(--surface);border-top:1px solid var(--line)}
+footer .wrap{padding-top:22px;padding-bottom:26px;display:flex;flex-direction:column;gap:10px;font-size:13px;color:var(--muted)}
+footer .fb{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+footer .fb img{height:44px;width:auto;background:#fff;border-radius:8px;padding:2px 6px}
+footer b{color:var(--ink)}
+@media (max-width:799px){
+  .pgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px}
+  .card .cimg{height:96px}.card .cimg img{max-height:86px}
+  .gtiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .gtile{min-height:120px}
+  .pcard .pb b{font-size:14.5px}
+  .hero-in{padding:22px 18px 20px}
+  .seg button{padding:9px 12px}
+  .fbody{padding:14px 12px 28px}
+  .fhead{padding:18px 58px 16px 16px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <button class="brand" data-go="" aria-label="Ir al inicio">
+      <img class="logo" src="logo-ias.png" alt="Innovagri Science (IAS)">
+      <span><b>Vademécum Agronómico IAS</b><small>Por Ing. Agr. Gianpieers Ignacio · Innovagri Science</small></span>
+    </button>
+    <nav class="tabs" aria-label="Secciones">
+      <button class="tab" data-go="" style="--tc:var(--brand)"><span class="ic" aria-hidden="true">🏠</span>Inicio</button>
+      <button class="tab" data-go="ia/irac" style="--tc:var(--m-ia)"><span class="ic" aria-hidden="true">🧪</span>Ingredientes</button>
+      <button class="tab" data-go="cultivo/Palto/plaga" style="--tc:var(--m-crop)"><span class="ic" aria-hidden="true">🌱</span>Cultivos</button>
+      <button class="tab" data-go="nutri/fert" style="--tc:var(--m-nut)"><span class="ic" aria-hidden="true">💧</span>Nutrición</button>
+      <button class="tab" data-go="plagas" style="--tc:var(--m-pest)"><span class="ic" aria-hidden="true">🐛</span>Plagas</button>
+    </nav>
+    <button class="theme" id="theme" aria-label="Cambiar modo claro u oscuro">🌓</button>
+  </div>
+</header>
+
+<main class="wrap" id="view"><p class="empty">Cargando el vademécum…</p></main>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="backdrop" data-close="1"></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="ftitle">
+    <button class="close" data-close="1" aria-label="Cerrar ficha">✕</button>
+    <div class="pscroll" id="pscroll"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="fb"><img src="logo-ias.png" alt="Innovagri Science"><span><b>Vademécum Agronómico IAS</b> · material de estudio elaborado por <b id="autor">Ing. Agr. Gianpieers Jeferson Ignacio Guevara</b> · Innovagri Science, Laboratorio de Investigación Científica. © 2026 Gianpieers Jeferson Ignacio Guevara.</span></div>
+    <p><a href="https://innovagriscience.com/">← Volver a innovagriscience.com</a></p>
+    <p><b>Aviso:</b> contenido educativo. No reemplaza la etiqueta registrada ni la recomendación de un ingeniero agrónomo colegiado. Verifica siempre el registro SENASA del producto para tu cultivo y el LMR vigente del mercado de destino. No se indican marcas comerciales, eficacias ni dosis.</p>
+    <p><b>Fuentes:</b> clasificaciones <a href="https://irac-online.org/mode-of-action/classification-online/">IRAC</a> y <a href="https://www.frac.info/fungicide-resistance-management/by-frac-mode-of-action-group">FRAC</a>; estructuras de <a href="https://pubchem.ncbi.nlm.nih.gov/">PubChem (NCBI)</a>; toxicología y estado en la UE de la <a href="https://sitem.herts.ac.uk/aeru/ppdb/">PPDB, Universidad de Hertfordshire</a>; LMR de la <a href="https://food.ec.europa.eu/plants/pesticides/eu-pesticides-database_en">base oficial de la UE</a>. Datos consultados en noviembre–diciembre de 2026.</p>
+    <p><b>Fotos:</b> de plagas, enfermedades y síntomas de deficiencia, de <a href="https://www.inaturalist.org/">iNaturalist</a> y <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, solo con licencias libres (CC0, CC BY o CC BY-SA). El autor y la licencia de cada foto aparecen en su ficha.</p>
+  </div>
+</footer>
+
+<script>
+{
+const AUTOR="Ing. Agr. Gianpieers Jeferson Ignacio Guevara";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inl=s=>esc(s).replace(/\*\*\*(.+?)\*\*\*/g,"<b><i>$1</i></b>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*])\*([^*\s][^*]*?)\*/g,"$1<i>$2</i>").replace(/`(.+?)`/g,"<code>$1</code>").replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+const norm=s=>String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const CROPS=["Arándano","Palto","Uva","Mango","Espárrago","Pimiento","Alcachofa","Cebolla"];
+const CR={"Arándano":{sci:"Vaccinium corymbosum",em:"🫐",c:"#4a5bc4"},"Palto":{sci:"Persea americana",em:"🥑",c:"#3f8f1c"},"Uva":{sci:"Vitis vinifera",em:"🍇",c:"#8a3fb0"},"Mango":{sci:"Mangifera indica",em:"🥭",c:"#d9822b"}};
+const KIND={irac:"Insecticidas · IRAC",frac:"Fungicidas · FRAC"};
+let D=null;
+const st={k:"irac",q:"",pq:"",pk:"",pc:"",gq:"",last:"",fcrop:"",ftab:0};
+
+/* ---------- utilidades ---------- */
+const colorOf=ia=>{const s=D.sys[ia.k][ia.sys];return `var(--s-${(s&&s.v)||ia.sys})`};
+const sysColor=(k,sys)=>{const s=D.sys[k][sys];return `var(--s-${(s&&s.v)||sys})`};
+const mainG=c=>(String(c).match(/^\d+/)||[c])[0];
+const rotKey=ia=>ia.k+":"+(ia.k==="irac"?mainG(ia.c):ia.c);
+const movOf=ia=>D.mov[ia.k].filter(m=>new RegExp(m.re,"i").test(ia.mov));
+const ENTRY=new Set(["cont","ing","vap","rep","fis","cur","err","def","bio"]);
+const MOVE=new Set(["sist","trans","riego"]);
+const mvTags=ia=>movOf(ia).map(m=>`<span class="mv ${m.k}">${esc(m.l)}</span>`).join("");
+const beeLvl=ia=>{if(!ia.tox)return "";const t=ia.tox.beeTxt||"";return t.includes("🔴")?"h":t.includes("🟡")&&!t.includes("🟢")?"m":t.includes("🟢")?"l":""};
+const beeTag=ia=>{const c=beeLvl(ia);return c?`<span class="bee ${c}">🐝 ${c==="h"?"alta":c==="m"?"moderada":"baja"}</span>`:""};
+const byId=id=>D.ias.find(x=>x.id===id);
+const pestBy=n=>D.pests.find(x=>x.n===n);
+const pColor=p=>p.k==="plaga"?"var(--m-pest)":"var(--m-dis)";
+const lowF=ia=>ia.k==="frac"&&/^(M|P07|BM|NC)/.test(ia.c);
+const groupsOf=k=>{const o=new Map();for(const ia of D.ias.filter(x=>x.k===k)){if(!o.has(ia.g))o.set(ia.g,{g:ia.g,gn:ia.gn,sys:ia.sys,c:colorOf(ia),sp:ia.sp,site:ia.site,how:ia.how,items:[]});o.get(ia.g).items.push(ia)}return [...o.values()]};
+const pestName=p=>p.c||p.n;
+const resolveLast=(txt,kind)=>{const n=norm(String(txt||"").replace(/\s*\((IRAC|FRAC)[^)]*\)\s*$/i,"").trim());if(!n)return null;
+  const ia=D.ias.find(x=>norm(x.n)===n)||D.ias.find(x=>norm(x.n).startsWith(n))||(n.length>3&&D.ias.find(x=>norm(x.n).includes(n)));
+  if(ia)return {key:rotKey(ia),code:ia.k==="irac"?mainG(ia.c):ia.c,gn:ia.gn,name:ia.n,k:ia.k,low:lowF(ia)};
+  const m=n.match(/^(?:(irac|frac)\s*)?(?:grupo\s*)?([a-z]{0,3}\s*\d+[a-z]?|un[a-z]?|nc)$/);
+  if(m){const k=m[1]||kind;let c=m[2].replace(/\s+/g,"").toUpperCase();if(k==="irac")c=mainG(c);const g=D.ias.find(x=>x.k===k&&rotKey(x)===k+":"+c)||D.ias.find(x=>x.k===k&&rotKey(x)===k+":"+c.replace(/^([A-Z]+)0*(\d)/,"$10$2"));if(g)return {key:rotKey(g),code:g.k==="irac"?mainG(g.c):g.c,gn:g.gn,name:null,k,low:lowF(g)}}
+  return {none:true}};
+const optsFor=p=>D.ias.filter(ia=>ia.k===(p.k==="plaga"?"irac":"frac")&&Object.values(ia.uses).some(ps=>ps.includes(p.n)));
+
+/* ---------- mini markdown ---------- */
+function mdHTML(src){
+  const L=String(src||"").replace(/<!--[\s\S]*?-->/g,"").split(/\r?\n/);let h="",i=0;
+  while(i<L.length){let l=L[i];
+    if(!l.trim()||/^-{3,}\s*$/.test(l)){i++;continue}
+    if(/^\s*\|/.test(l)){const rows=[];while(i<L.length&&/^\s*\|/.test(L[i]))rows.push(L[i++]);
+      const cells=r=>r.trim().replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
+      const body=rows.filter(r=>!/^\s*\|[\s:|-]+\|\s*$/.test(r));const hd=cells(body.shift()||"");
+      h+=`<div class="tw"><table><thead><tr>${hd.map(c=>`<th>${inl(c)}</th>`).join("")}</tr></thead><tbody>${body.map(r=>`<tr>${cells(r).map(c=>`<td>${inl(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;continue}
+    if(/^\s*>/.test(l)){const q=[];while(i<L.length&&/^\s*>/.test(L[i]))q.push(L[i++].replace(/^\s*>\s?/,""));h+=`<blockquote>${mdHTML(q.join("\n"))}</blockquote>`;continue}
+    if(/^\s*([-*]|\d+\.)\s+/.test(l)){const ol=/^\s*\d+\./.test(l);const it=[];while(i<L.length&&/^\s*([-*]|\d+\.)\s+/.test(L[i]))it.push(L[i++].replace(/^\s*([-*]|\d+\.)\s+/,""));h+=`<${ol?"ol":"ul"}>${it.map(x=>`<li>${inl(x)}</li>`).join("")}</${ol?"ol":"ul"}>`;continue}
+    if(/^#{2,4}\s/.test(l)){h+=`<h4>${inl(l.replace(/^#+\s*/,""))}</h4>`;i++;continue}
+    const p=[];while(i<L.length&&L[i].trim()&&!/^\s*(\||>|[-*]\s|\d+\.\s|#{2,4}\s)/.test(L[i]))p.push(L[i++]);h+=`<p>${p.map(inl).join("<br>")}</p>`}
+  return `<div class="md">${h}</div>`;
+}
+function cycleHTML(src){
+  const rows=String(src||"").split(/\r?\n/).filter(r=>/^\s*\|/.test(r)&&!/^\s*\|[\s:|-]+\|\s*$/.test(r));
+  if(rows.length<2)return mdHTML(src);
+  const cells=r=>r.trim().replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
+  const hd=cells(rows[0]);const rest=String(src).split(/\r?\n/).filter(r=>!/^\s*\|/.test(r)).join("\n");
+  return `<div class="cyc">${rows.slice(1).map((r,i)=>{const c=cells(r);return `<div class="cstep"><span class="dotn">${i+1}</span><div><b>${inl(c[0])}</b>${c.slice(1).map((x,j)=>x?`<div class="${j===0?"w":"t"}">${hd[j+1]&&j>0?`<span class="small">${inl(hd[j+1])}:</span> `:""}${inl(x)}</div>`:"").join("")}</div></div>`}).join("")}</div>${rest.trim()?mdHTML(rest):""}`;
+}
+
+/* ---------- rutas ---------- */
+const parse=()=>{const [m,d]=decodeURIComponent(location.hash.slice(1)).split("~");return {path:(m||"").split("/").filter(Boolean),det:d||""}};
+const go=(path,det)=>{const h="#"+path+(det?"~"+det:"");if(location.hash!==h)location.hash=h;else route()};
+const curPath=()=>parse().path.join("/");
+function openDet(id){st.ftab=0;st.last="";st.fcrop="";location.hash="#"+curPath()+"~"+id}
+function closeDet(){if(history.state&&history.state.opened){history.back()}else{location.hash="#"+curPath()}}
+
+/* ---------- Inicio ---------- */
+function viewHome(){
+  const n=k=>D.ias.filter(x=>x.k===k).length;
+  const np=D.pests.filter(p=>p.k==="plaga").length,ne=D.pests.length-np,nf=D.pests.filter(p=>p.ph).length;
+  return `<section class="hero"><div class="hero-in">
+    <span class="kick">🌿 Material de estudio · agroexportación del Perú</span>
+    <h1>Vademécum Agronómico IAS</h1>
+    <p class="autorline">Autor: <b>${esc(AUTOR)}</b> · Innovagri Science</p>
+    <p>Aprende cómo actúa cada ingrediente activo, reconoce plagas y enfermedades con fotos y su ciclo, y arma una rotación de modos de acción según lo último que aplicaste. Sin marcas comerciales.</p>
+    <div class="gsearch"><span class="mag" aria-hidden="true">🔍</span><input id="gq" type="search" placeholder="Busca: spinetoram, trips, oídio, palto…" autocomplete="off" aria-label="Buscar en todo el vademécum" value="${esc(st.gq)}"><div class="gres" id="gres" hidden></div></div>
+    <div class="stats"><span><b>${n("irac")}</b>insecticidas y acaricidas</span><span><b>${n("frac")}</b>fungicidas</span><span><b>${np}</b>plagas</span><span><b>${ne}</b>enfermedades</span><span><b>${D.nutRaw.length}</b>insumos de nutrición</span><span><b>4</b>cultivos</span></div>
+  </div><div class="stripes">${["nervio","crec","resp","intes","amino","senal","lip","pared","multi"].map(s=>`<span style="--c:var(--s-${s})"></span>`).join("")}</div></section>
+  <div class="sec-title"><h2>¿Por dónde empiezas?</h2></div>
+  <div class="big3">
+    <button class="big" data-go="ia/irac" style="--c:var(--m-ia)"><span class="em">🧪</span><b>Ingredientes activos</b><small>Grupos IRAC y FRAC en colores. Estructura química, cómo entra, cómo se mueve, LMR y toxicidad.</small></button>
+    <button class="big" data-go="cultivo/Palto/plaga" style="--c:var(--m-crop)"><span class="em">🌱</span><b>Por cultivo</b><small>Arándano, palto, uva y mango: plagas, enfermedades y nutrición.</small></button>
+    <button class="big" data-go="plagas" style="--c:var(--m-pest)"><span class="em">🐛</span><b>Plagas y enfermedades</b><small>${nf} con foto, descripción y ciclo. Te ayudo a rotar según tu última aplicación.</small></button>
+    <button class="big" data-go="nutri/fert" style="--c:var(--m-nut)"><span class="em">💧</span><b>Nutrición y bioestimulantes</b><small>Para qué sirve cada elemento, cómo se ve si falta, fertilizantes, bioestimulantes y reguladores: cómo actúan y qué beneficio dan.</small></button>
+  </div>
+  <div class="sec-title"><h2>Cómo usarlo</h2></div>
+  <div class="howto">
+    <div class="step" style="--c:var(--m-pest)"><span class="n">1</span><p><b>Identifica</b>Busca la plaga o enfermedad, compara con la foto y revisa en qué estado del ciclo está.</p></div>
+    <div class="step" style="--c:var(--m-ia)"><span class="n">2</span><p><b>Elige el modo de acción</b>Mira qué ingredientes activos la controlan y cómo entran: contacto, ingestión, sistémico o translaminar.</p></div>
+    <div class="step" style="--c:var(--m-crop)"><span class="n">3</span><p><b>Rota</b>Indica qué aplicaste la última vez y te marco en verde los grupos con los que puedes rotar.</p></div>
+  </div>`;
+}
+function gsearch(q){
+  const box=$("#gres");if(!box)return;const n=norm(q.trim());
+  if(n.length<2){box.hidden=true;box.innerHTML="";return}
+  const ias=D.ias.filter(ia=>norm(ia.n+" "+ia.c+" "+ia.gn).includes(n)).slice(0,6);
+  const ps=D.pests.filter(p=>norm(p.n+" "+p.c+" "+p.g).includes(n)).slice(0,6);
+  const cr=Object.keys(CR).filter(c=>norm(c).includes(n));
+  const ins=D.nutRaw.filter(r=>norm(r.n+" "+(D.nutG[r.c]||{}).n).includes(n)).slice(0,5);
+  box.innerHTML=[...cr.map(c=>`<button data-go="cultivo/${c}/plaga"><span class="thumb" style="display:grid;place-items:center;font-size:24px">${CR[c].em}</span><span><b>${c}</b><small>Cultivo · ${CR[c].sci}</small></span></button>`),
+    ...ps.map(p=>`<button data-det="p:${esc(p.n)}">${p.ph?`<img class="thumb" src="${esc(p.ph.f)}" alt="">`:`<span class="thumb"></span>`}<span><b>${esc(pestName(p))}</b><small><i>${esc(p.n)}</i> · ${p.k==="plaga"?"Plaga":"Enfermedad"}</small></span></button>`),
+    ...ias.map(ia=>`<button data-det="${esc(ia.id)}"><span class="code" style="--c:${colorOf(ia)}">${esc(ia.c)}</span><span><b>${esc(ia.n)}</b><small>${ia.k==="irac"?"Insecticida":"Fungicida"} · ${esc(ia.gn)}</small></span></button>`),
+    ...ins.map(r=>`<button data-det="i:${esc(r.id)}"><span class="code" style="--c:${nutColor(r.c)}">${esc(r.c.length<3?r.c:"💧")}</span><span><b>${esc(r.n)}</b><small>${esc(SEGN[segOf(r.c)])} · ${esc((D.nutG[r.c]||{}).n||"")}</small></span></button>`)].join("")||`<p class="empty" style="box-shadow:none">Sin resultados para «${esc(q)}».</p>`;
+  box.hidden=false;
+}
+
+/* ---------- Ingredientes ---------- */
+function viewIA(k,g){
+  st.k=k;const groups=groupsOf(k);
+  if(g){const G=groups.find(x=>x.g===g);if(G)return viewGroup(k,G)}
+  const q=norm(st.q);
+  const head=`<div class="bar"><div class="seg" role="group" aria-label="Tipo">${Object.entries(KIND).map(([kk,l])=>`<button data-go="ia/${kk}" aria-pressed="${k===kk}" style="--c:var(--m-ia)">${l}</button>`).join("")}</div>
+    <input class="search" id="q" type="search" placeholder="Buscar ingrediente activo o plaga…" value="${esc(st.q)}" aria-label="Buscar ingrediente activo"></div>`;
+  if(q){const list=D.ias.filter(x=>x.k===k&&norm(x.n+" "+x.c+" "+x.gn+" "+x.t).includes(q));
+    return head+`<p class="small">${list.length} resultado${list.length===1?"":"s"} para «${esc(st.q)}»</p><div class="cards">${list.map(card).join("")}</div>${list.length?"":`<p class="empty">No hay ingredientes activos con «${esc(st.q)}».</p>`}`}
+  const bySys=new Map();groups.forEach(G=>{if(!bySys.has(G.sys))bySys.set(G.sys,[]);bySys.get(G.sys).push(G)});
+  return head+`<p class="small">Toca un grupo para ver cómo actúa y sus ingredientes activos. Cada color es un sistema del ${k==="irac"?"insecto":"hongo"} que el grupo ataca.</p>`+
+    [...bySys.entries()].map(([sys,gs])=>{const S=D.sys[k][sys]||{};return `<div class="sysrow" style="--c:${sysColor(k,sys)}"><h3>${esc(S.n||sys)}</h3><p>${esc(S.s||"")}</p></div>
+    <div class="gtiles">${gs.map(G=>`<button class="gtile" data-go="ia/${k}/${esc(G.g)}" style="--c:${G.c}" data-n="${esc(G.g)}"><span class="gc">${esc(G.g)}</span><span class="gn">${esc(G.gn)}</span><span class="gx"><span class="pill">${G.items.length} i.a.</span><span class="pill">${k==="frac"?"Riesgo "+esc(String(G.sp).toLowerCase()):esc(String(G.sp).split(/[;(.]/)[0].toLowerCase())}</span></span></button>`).join("")}</div>`}).join("");
+}
+function viewGroup(k,G){
+  const S=D.sys[k][G.sys]||{};const ia0=G.items[0];
+  return `<div class="crumbs"><button data-go="ia/${k}">← ${KIND[k]}</button><span>/ Grupo ${esc(G.g)}</span></div>
+  <section class="gbanner" style="--c:${G.c}"><div class="row"><span class="bc">${esc(G.g)}</span><div><h2>${esc(G.gn)}</h2><p>${esc(S.n||"")}</p></div></div>
+    <div class="gfacts"><div><b>Dónde actúa</b>${esc(ia0.site)}</div><div><b>${k==="frac"?"Riesgo de resistencia":"Velocidad"}</b>${esc(G.sp)}</div><div><b>Ingredientes</b>${G.items.length} en este vademécum</div></div>
+    <p>${esc(ia0.how)}</p></section>
+  ${k==="irac"&&mainG(G.g)==="4"?`<p class="note" style="margin-top:12px">Los subgrupos 4A a 4F actúan en el mismo receptor: para rotar cuenta todo el grupo 4 como uno solo.</p>`:""}
+  <div class="cards">${G.items.map(card).join("")}</div>`;
+}
+const card=ia=>`<button class="card" data-det="${esc(ia.id)}" style="--c:${colorOf(ia)}">
+  <span class="cimg">${ia.img?`<img src="img/${esc(ia.img)}" alt="" loading="lazy">`:`<span class="noimg">${ia.k==="irac"?"🦠":"🍄"}</span>`}<span class="code">${esc(ia.c)}</span></span>
+  <span class="cb"><span class="nm">${esc(ia.n)}</span><span class="sub">${esc(ia.t)}</span><span class="tags">${mvTags(ia)}${beeTag(ia)}${senNat(ia)}</span></span></button>`;
+
+/* ---------- Cultivos ---------- */
+function viewCrop(c,t){
+  if(!CR[c])c="Palto";if(!["plaga","enfermedad","nutricion"].includes(t))t="plaga";
+  const pests=D.pests.filter(p=>p.crops.includes(c));const nut=D.nut[c];
+  const cnt={plaga:pests.filter(p=>p.k==="plaga").length,enfermedad:pests.filter(p=>p.k==="enfermedad").length,nutricion:nut?nut.needs.length:0};
+  const T={plaga:["🐛 Plagas","var(--m-pest)"],enfermedad:["🍄 Enfermedades","var(--m-dis)"],nutricion:["🌿 Nutrición","var(--m-crop)"]};
+  let body="";
+  if(t==="nutricion"){const grp={};(nut?nut.needs:[]).forEach(n=>(grp[n.g]=grp[n.g]||[]).push(n));
+    const X=(D.nutDx||{})[c]||{};
+    body=(X.dx&&X.dx.length?`<div class="sec-title"><h2>🩺 Diagnóstico en campo</h2><small>Qué ves en la planta y qué le falta. Fotos de referencia con licencia libre.</small></div>
+      <div class="dxgrid">${X.dx.map(dxCard).join("")}</div>${X.note?`<div style="margin-top:10px">${mdHTML(X.note)}</div>`:""}`:"")+
+      (X.etapas?`<div class="sec-title"><h2>📅 Qué pide en cada etapa</h2><small>${esc(c)}</small></div><div class="box" style="--c:var(--m-crop)">${mdHTML(X.etapas)}</div>`:"")+
+      `<div class="sec-title"><h2>🧪 Necesidades e insumos</h2><small>Toca una necesidad para ver los insumos y para qué sirven · <button class="linkb" data-go="nutri/fert">Ver todos los insumos →</button></small></div>`+
+      Object.entries(grp).map(([g,ns])=>`<h3 class="ghead">${esc(g)}</h3><div class="pgrid">${ns.map(n=>`<button class="ncard" data-det="n:${esc(c)}:${esc(n.id)}" style="--c:var(--m-crop)"><b>${esc(n.n)}</b><small>${esc(n.c||"")}</small></button>`).join("")}</div>`).join("")}
+  else{const grp={};pests.filter(p=>p.k===t).forEach(p=>(grp[p.g]=grp[p.g]||[]).push(p));
+    body=Object.entries(grp).map(([g,ps])=>`<h3 class="ghead">${esc(g)}</h3><div class="pgrid">${ps.map(pcard).join("")}</div>`).join("")}
+  return `<div class="croptiles" role="group" aria-label="Cultivo">${Object.entries(CR).map(([k,v])=>`<button class="ctile" data-go="cultivo/${k}/${t}" aria-pressed="${c===k}" style="--c:${v.c}"><span class="em">${v.em}</span><span><b>${k}</b><small>${v.sci}</small></span></button>`).join("")}</div>
+  <div class="ktabs" role="group" aria-label="Sección">${Object.entries(T).map(([k,[l,col]])=>`<button class="ktab" data-go="cultivo/${c}/${k}" aria-pressed="${t===k}" style="--c:${col}">${l}<span class="n">${cnt[k]}</span></button>`).join("")}</div>
+  ${body}
+  <p class="legal" style="margin-top:18px">Las hortalizas (espárrago, ají y pimiento, alcachofa, cebolla) aún no tienen fichas por especie; por ahora aparecen en las tablas de LMR de cada ingrediente.</p>`;
+}
+const EL={Fe:["Hierro","#c79a00"],N:["Nitrógeno","#3f8f1c"],K:["Potasio","#d9822b"],Mg:["Magnesio","#0d8585"],Zn:["Zinc","#5a6b8c"],B:["Boro","#9a3fb0"],Ca:["Calcio","#1f68c0"],Sal:["Sales / cloro","#b4371f"]};
+const dxCard=x=>{const e=x.el.find(k=>D.nutPh&&D.nutPh[k]);const ph=e&&D.nutPh[e];
+  return `<div class="dxcard" style="--c:${x.el.length?EL[x.el[0]][1]:"var(--m-crop)"}">
+  <div class="ph">${ph?`<img src="${esc(ph.f)}" alt="Síntoma de falta de ${esc(EL[e][0].toLowerCase())}" loading="lazy">`:`<span class="none">${x.el.includes("Sal")?"🧂":x.el.length?"🍃":"🌳"}</span>`}
+  <span class="els">${x.el.map(k=>`<span style="--c:${EL[k][1]}">${esc(k==="Sal"?"Sales":k)}</span>`).join("")}</span></div>
+  <div class="db"><p class="sy">${inl(x.s)}</p><p class="ca"><b>Causa probable:</b> ${inl(x.c)}</p>
+  ${ph?`<p class="credit0">📷 Falta de ${esc(EL[e][0].toLowerCase())} en ${esc(ph.host)} (referencia) · ${esc(ph.by)} · ${esc(ph.lic)} · <a href="${esc(ph.page)}" target="_blank" rel="noopener">${esc(ph.src)}</a></p>`:""}</div></div>`};
+const pcard=p=>`<button class="pcard" data-det="p:${esc(p.n)}" style="--c:${pColor(p)}">
+  <span class="ph">${p.ph?`<img src="${esc(p.ph.f)}" alt="${esc(pestName(p))}" loading="lazy">`:`<span class="none">${p.k==="plaga"?"🐛":"🍄"}</span>`}<span class="kind">${p.k==="plaga"?"Plaga":"Enfermedad"}</span></span>
+  <span class="pb"><b>${esc(pestName(p))}</b><i>${esc(p.n)}</i><span class="crs">${p.crops.map(c=>`<span>${CR[c]?CR[c].em:""} ${esc(c)}</span>`).join("")}</span></span></button>`;
+
+/* ---------- Plagas ---------- */
+function viewPests(){
+  const q=norm(st.pq);
+  const list=D.pests.filter(p=>(!st.pk||p.k===st.pk)&&(!st.pc||p.crops.includes(st.pc))&&(!q||norm(p.n+" "+p.c+" "+p.g+" "+p.crops.join(" ")).includes(q)));
+  return `<div class="bar"><input class="search" id="pq" type="search" placeholder="Escribe: trips, oídio, Phytophthora, cochinilla…" value="${esc(st.pq)}" aria-label="Buscar plaga o enfermedad">
+    <div class="seg" role="group" aria-label="Tipo">${[["","Todas"],["plaga","🐛 Plagas"],["enfermedad","🍄 Enfermedades"]].map(([k,l])=>`<button data-pk="${k}" aria-pressed="${st.pk===k}" style="--c:${k==="enfermedad"?"var(--m-dis)":"var(--m-pest)"}">${l}</button>`).join("")}</div></div>
+  <div class="chips" role="group" aria-label="Cultivo">${[["","Todos los cultivos"],...Object.keys(CR).map(c=>[c,CR[c].em+" "+c])].map(([c,l])=>`<button class="chip" data-pc="${c}" aria-pressed="${st.pc===c}" style="--c:${c?CR[c].c:"var(--brand)"}">${l}</button>`).join("")}</div>
+  <p class="small" style="margin-top:12px">${list.length} resultado${list.length===1?"":"s"}</p>
+  <div class="pgrid">${list.map(pcard).join("")}</div>${list.length?"":`<p class="empty">No hay resultados para «${esc(st.pq)}».</p>`}`;
+}
+
+/* ---------- Fichas ---------- */
+function tabs(names,c){return `<div class="ftabs" role="tablist" style="--c:${c}">${names.map((n,i)=>`<button role="tab" data-ftab="${i}" aria-selected="${st.ftab===i}">${n}</button>`).join("")}</div>`}
+function fichaIA(ia){
+  const c=colorOf(ia),mv=movOf(ia);
+  const ent=mv.filter(m=>ENTRY.has(m.k)),mov=mv.filter(m=>MOVE.has(m.k));
+  const same=D.ias.filter(x=>x.id!==ia.id&&rotKey(x)===rotKey(ia));
+  const others=groupsOf(ia.k).filter(G=>rotKey(G.items[0])!==rotKey(ia));
+  const low=lowF(ia);
+  const mrl=ia.mrl==="default"?`<div class="note warn">Sin LMR propio en la UE para estos cultivos: se aplica <b>0,01 mg/kg por defecto</b> (en la práctica, «residuo cero»).</div>`:
+    Array.isArray(ia.mrl)?`<div class="mrl">${CROPS.map((n,i)=>{const v=ia.mrl[i];const r=/\*|def\./.test(v);const ok=/No requiere/.test(v)||(!r&&parseFloat(String(v).replace(",","."))>=0.5);return `<div class="${r?"risk":ok?"ok":""}"><small>${n}</small><b>${esc(v)}</b></div>`}).join("")}</div>
+    <p class="legal">En rojo: límite de cuantificación o valor por defecto («residuo cero»). En verde: margen holgado o no requiere LMR.</p>`:
+    `<div class="note">No hay un LMR propio: los microorganismos y extractos aprobados suelen estar exentos (anexo IV), pero depende de la cepa.</div>`;
+  const P=[
+`<div class="box"><h3>🧬 Estructura química</h3>${ia.img?`<div class="struct"><img src="img/${esc(ia.img)}" alt="Estructura química de ${esc(ia.n)}"></div><span class="small">Imagen de PubChem (NCBI)</span>`:`<p>${ia.orig?inl(ia.orig):"No tiene una estructura química única (organismo vivo, extracto o mezcla)."}</p>`}
+  <dl class="kv">${ia.cas?`<dt>CAS</dt><dd>${esc(ia.cas)}</dd>`:""}${ia.f?`<dt>Fórmula</dt><dd>${esc(ia.f)}</dd><dt>Peso molecular</dt><dd>${esc(ia.mw)} g/mol</dd>`:""}${ia.img&&ia.orig?`<dt>Origen</dt><dd>${inl(ia.orig)}</dd>`:""}${ia.logp?`<dt>Log P</dt><dd>${esc(ia.logp)}</dd>`:""}${ia.fam&&ia.fam!==ia.gn?`<dt>Familia</dt><dd>${esc(ia.fam)}</dd>`:""}</dl></div>
+<div class="box"><h3>🎯 ${ia.k==="irac"?"Qué le hace a la plaga":"Qué le hace al hongo"}</h3><p><b>Dónde actúa:</b> ${esc(ia.site)}.</p><p>${esc(ia.how)}</p>${ia.tip?`<div class="note">💡 ${esc(ia.tip)}</div>`:""}<p class="small">${ia.k==="frac"?"Riesgo de resistencia":"Velocidad"}: ${esc(ia.sp)}</p></div>
+<div class="box"><h3>🚪 ${ia.k==="irac"?"Cómo entra a la plaga":"Cómo protege"}</h3><div class="expl">${ent.map(m=>`<div><span class="mv ${m.k}">${esc(m.l)}</span><span>${esc(m.h)}</span></div>`).join("")||`<p>${esc(ia.mov)}</p>`}</div></div>
+<div class="box"><h3>🌿 Cómo se mueve en la planta</h3><div class="expl">${mov.map(m=>`<div><span class="mv ${m.k}">${esc(m.l)}</span><span>${esc(m.h)}</span></div>`).join("")||`<div><span class="mv">Contacto</span><span>No se mueve dentro de la planta: actúa donde cae. Necesita buena cobertura.</span></div>`}</div></div>`,
+`${senBox(ia)}<div class="box"><h3>${ia.k==="irac"?"🐛 Plagas que controla":"🍄 Enfermedades que controla"}</h3><p>${esc(ia.t)}.</p>${ia.note?`<div class="note">${esc(ia.note)}</div>`:""}
+  ${Object.entries(ia.uses).map(([cr,ps])=>`<div><p><b>${CR[cr]?CR[cr].em:""} ${esc(cr)}</b></p><div class="chips" style="margin-top:6px">${ps.map(p=>{const P=pestBy(p);return `<button class="ichip" data-det="p:${esc(p)}">${P&&P.ph?`<img src="${esc(P.ph.f)}" alt="" style="width:22px;height:22px;border-radius:50%;object-fit:cover">`:""}<i>${esc(p)}</i></button>`}).join("")}</div></div>`).join("")}
+  ${Object.entries(ia.cnotes).map(([cr,n])=>`<div class="note crop"><b>${esc(cr)}:</b> ${esc(n)}</div>`).join("")}</div>
+<div class="box"><h3>🌍 LMR en la Unión Europea (mg/kg)</h3>${mrl}
+  ${ia.eu?`<div class="note${ia.eu.ok?"":" warn"}">${ia.eu.ok?`✅ Aprobado en la UE${ia.eu.exp?" hasta el "+esc(ia.eu.exp):""}.`:"⚠️ <b>No aprobado en la UE.</b> Sus LMR pueden bajar a 0,01 en una revisión: verifícalos cada campaña."}</div>`:""}</div>`,
+`<div class="box"><h3>☠️ Toxicología</h3>${ia.tox?`<dl class="kv"><dt>Clase OMS</dt><dd>${inl(ia.tox.who)}</dd><dt>DL₅₀ oral rata</dt><dd>${ia.tox.rat?esc(ia.tox.rat)+" mg/kg":"sin dato"}</dd><dt>Abejas (contacto)</dt><dd>${esc(ia.tox.bee)}<br>${inl(ia.tox.beeTxt)}</dd></dl>`:`<p>Depende de la cepa o formulación: revisa la etiqueta registrada.</p>`}</div>`,
+`<div class="box"><h3>🔄 Rotación</h3>
+  ${low?`<p>Riesgo de resistencia bajo: es buen socio para mezclar con fungicidas de un solo sitio.</p>`:""}
+  ${same.length?`<p>${low?"Mismo grupo:":"<b>No lo alternes con</b> (mismo modo de acción):"}</p><div class="chips">${same.map(x=>`<button class="ichip" data-det="${esc(x.id)}" style="--c:${colorOf(x)}"><span class="code">${esc(x.c)}</span>${esc(x.n)}</button>`).join("")}</div>`:`<p>Es el único de su grupo en este vademécum.</p>`}
+  ${ia.k==="irac"&&mainG(ia.c)==="4"?`<p class="legal">Los subgrupos 4A a 4F actúan en el mismo receptor: cuenta todo el grupo 4 como uno solo.</p>`:""}
+  <p class="legal">Regla general: no repitas el mismo grupo en generaciones seguidas de la plaga ni en aplicaciones seguidas.</p></div>
+<div class="box"><h3>✅ Grupos distintos para rotar</h3><p class="small">Elige según la plaga: revisa en su ficha cuáles la controlan.</p><div class="chips">${others.map(G=>`<button class="ichip" data-go2="ia/${ia.k}/${esc(G.g)}" style="--c:${G.c}"><span class="code">${esc(G.g)}</span>${esc(G.gn)}</button>`).join("")}</div></div>`,
+`<div class="box"><h3>📚 Fuentes</h3><ul class="srcs">${ia.ppdb?`<li><a href="${esc(ia.ppdb)}" target="_blank" rel="noopener">PPDB: ${esc(ia.ppdbn)}</a></li>`:""}${ia.cid?`<li><a href="https://pubchem.ncbi.nlm.nih.gov/compound/${esc(ia.cid)}" target="_blank" rel="noopener">PubChem CID ${esc(ia.cid)}</a></li>`:""}<li><a href="https://food.ec.europa.eu/plants/pesticides/eu-pesticides-database_en" target="_blank" rel="noopener">Base de LMR de la UE</a></li><li><a href="${ia.k==="irac"?"https://irac-online.org/mode-of-action/classification-online/":"https://www.frac.info/fungicide-resistance-management/by-frac-mode-of-action-group"}" target="_blank" rel="noopener">Clasificación ${ia.k==="irac"?"IRAC":"FRAC"}</a></li></ul>
+  <p class="legal">Ficha educativa. No reemplaza la etiqueta registrada ni la recomendación de un ingeniero agrónomo colegiado.</p></div>`];
+  const names=["Cómo actúa","Usos y LMR","Toxicidad","Rotación","Fuentes"];
+  return `<div class="fhead" style="--c:${c}"><span class="bc">${esc(ia.c)}</span><div><h2 id="ftitle">${esc(ia.n)}</h2><div class="sub">${ia.k==="irac"?"Insecticida/acaricida · IRAC":"Fungicida · FRAC"} ${esc(ia.g)} · ${esc(ia.gn)}</div><div class="tags" style="margin-top:8px">${mvTags(ia)}${beeTag(ia)}${senNat(ia)}</div></div></div>
+  ${tabs(names,c)}<div class="fbody" style="--c:${c}">${P[Math.min(st.ftab,P.length-1)]}</div>`;
+}
+function fichaPest(p){
+  const c=pColor(p);const F=p.fi||{};const crops=Object.keys(F);
+  const fc=crops.includes(st.fcrop)?st.fcrop:crops[0];const E=F[fc]||{};
+  const opts=optsFor(p);const kind=p.k==="plaga"?"IRAC":"FRAC";const scrop=p.crops.includes(st.fcrop)?st.fcrop:(fc&&p.crops.includes(fc)?fc:p.crops[0]);
+  const kk=p.k==="plaga"?"irac":"frac";const L=resolveLast(st.last,kk);const valid=!!(L&&!L.none&&L.k===kk);
+  const groups={};opts.forEach(ia=>(groups[rotKey(ia)]=groups[rotKey(ia)]||[]).push(ia));
+  const isNo=g=>valid&&rotKey(g[0])===L.key&&!lowF(g[0]);
+  const order=Object.values(groups).sort((a,b)=>isNo(a)-isNo(b));
+  const nextOk=valid?order.filter(g=>!isNo(g)):[];
+  const csel=crops.length>1?`<div class="cropsel"><span class="small">Ficha del cultivo:</span>${crops.map(k=>`<button class="chip" data-fcrop="${esc(k)}" aria-pressed="${k===fc}" style="--c:${CR[k]?CR[k].c:"var(--brand)"}">${CR[k]?CR[k].em:""} ${esc(k)}</button>`).join("")}</div>`:"";
+  const P=[
+`${csel}<div class="box"><h3>🔎 ${p.k==="plaga"?"Quién es":"Qué es"}</h3>${mdHTML(E.meta||"")}</div>
+<div class="box"><h3>👁️ Cómo reconocerla${fc?" en "+esc(fc).toLowerCase():""}</h3>${E.rec?mdHTML(E.rec):"<p>Descripción en preparación.</p>"}</div>`,
+`${csel}<div class="box"><h3>🔁 ${p.k==="plaga"?"Ciclo biológico":"Ciclo de la enfermedad"}</h3>${E.ciclo?cycleHTML(E.ciclo):"<p>En preparación.</p>"}</div>`,
+`<div class="rot"><label for="last">🔄 ¿Qué aplicaste la última vez?</label>
+  <div class="lastrow"><input id="last" list="ialist" type="search" autocomplete="off" placeholder="Escribe o elige: spinetoram, abamectina, grupo 28…" value="${esc(st.last)}" aria-label="Último ingrediente activo aplicado"><button class="go" data-lastgo="1">Ver</button></div>
+  <datalist id="ialist">${D.ias.filter(x=>x.k===kk).map(ia=>`<option value="${esc(ia.n)} (${kind} ${esc(ia.c)})"></option>`).join("")}</datalist>
+  <div class="chips"><span class="small">Sugerencias:</span>${opts.slice(0,10).map(ia=>`<button class="ichip" data-lastpick="${esc(ia.n)}" style="--c:${colorOf(ia)}"><span class="code">${esc(ia.k==="irac"?mainG(ia.c):ia.c)}</span>${esc(ia.n)}</button>`).join("")}</div>
+  ${!L?`<p class="small">Escribe cualquier ingrediente activo que aplicaste (aunque no esté en la lista de esta ${p.k}) o el número de grupo ${kind}. Te marco qué grupo no repetir y con cuáles puedes rotar.</p>`
+   :L.none?`<p>🤔 No encuentro «${esc(st.last)}». Revisa cómo se escribe o pon el número de grupo ${kind} (por ejemplo ${kind==="IRAC"?"5 o 28":"M03 o 7"}).</p>`
+   :!valid?`<p>ℹ️ <b>${esc(L.name||"Ese grupo")}</b> es ${L.k==="irac"?"un insecticida (IRAC)":"un fungicida (FRAC)"}: no cuenta para la rotación de ${kk==="irac"?"insecticidas":"fungicidas"} de esta ${p.k}.</p>`
+   :`<p>${L.name?`Aplicaste <b>${esc(L.name)}</b> (${kind} ${esc(L.code)}). `:""}${L.low?`✅ El grupo <b>${esc(L.code)}</b> es multisitio o de bajo riesgo: puede repetirse, mejor en mezcla.`:`❌ No repitas el grupo <b>${esc(L.code)}</b> (${esc(L.gn)}).`}</p><div class="next">✅ Puedes rotar con: ${nextOk.map(g=>`<span class="code" style="--c:${colorOf(g[0])}">${esc(g[0].k==="irac"?mainG(g[0].c):g[0].c)}</span>`).join("")||"ninguno registrado"}</div>`}</div>
+<p class="small">${opts.length} ingredientes activos según las fichas de estudio de ${esc(p.crops.join(", "))}, agrupados por modo de acción (${kind}). Tócalos para ver su ficha.</p>
+${p.crops.length>1?`<div class="cropsel"><span class="small">Registro SENASA en:</span>${p.crops.map(k=>`<button class="chip" data-fcrop="${esc(k)}" aria-pressed="${k===scrop}" style="--c:${CR[k]?CR[k].c:"var(--brand)"}">${CR[k]?CR[k].em:""} ${esc(k)}</button>`).join("")}</div>`:""}
+${(()=>{const R=((D.senasa||{}).pest||{})[p.n]||{};const L=R[scrop];return `<div class="box" style="--c:#1a9a4a"><h3>📋 Registrados en SENASA para esta ${p.k} en ${esc(scrop.toLowerCase())}</h3>${L&&L.length?`<div class="chips">${L.map(x=>{const ia=x.id&&byId(x.id);return ia?`<button class="ichip" data-det="${esc(ia.id)}" style="--c:${colorOf(ia)}"><span class="code">${esc(ia.k==="irac"?mainG(ia.c):ia.c)}</span>${esc(ia.n)}</button>`:`<span class="ichip">${esc(x.n)}</span>`}).join("")}</div><p class="small">Ingredientes activos con al menos un producto vigente cuya etiqueta incluye esta ${p.k} en este cultivo (solos o en mezcla). Los que no tienen código aún no tienen ficha en el vademécum.</p>`:`<p>⚠️ <b>Ningún producto vigente</b> en SENASA tiene esta ${p.k} en su etiqueta para ${esc(scrop.toLowerCase())}. Consulta a SENASA o a un ingeniero colegiado antes de aplicar.</p>`}</div>`})()}
+<p class="small"><span class="sen ok">✅ SENASA</span> registrado para esta ${p.k} en ${esc(scrop.toLowerCase())} · <span class="sen mid">🟡 otra plaga</span> registrado en el cultivo, pero no para esta ${p.k} · <span class="sen no">⚠️</span> sin registro en el cultivo o en el Perú.</p>
+${order.map(g=>{const ia0=g[0];const no=isNo(g);return `<div class="optg${no?" no":""}" style="--c:${colorOf(ia0)}"><h4><span class="code">${esc(ia0.k==="irac"?mainG(ia0.c):ia0.c)}</span>${esc(ia0.gn)}${valid?(no?`<span class="badge no">No repetir</span>`:`<span class="badge si">Puedes rotar</span>`):""}</h4>
+  ${g.map(ia=>`<button class="opt" data-det="${esc(ia.id)}" style="--c:${colorOf(ia)}"><span class="nm">${esc(ia.n)}</span>${senTag(ia,scrop,p.n)}${mvTags(ia)}${beeTag(ia)}</button>`).join("")}</div>`}).join("")||`<p class="empty">Sin ingredientes activos en las fichas.</p>`}
+<p class="legal">Registro SENASA consultado en SIGIA el ${senFecha()}. Usa solo productos cuya etiqueta incluya tu cultivo y tu plaga, y revisa el LMR del mercado de destino.</p>`,
+`<div class="box"><h3>📚 Fuentes</h3>${crops.map(k=>F[k].fu?`<p><b>${esc(k)}:</b></p>${mdHTML(F[k].fu)}`:"").join("")||"<p>Fichas de estudio del Vademécum Agronómico IAS.</p>"}
+${p.ph?`<p><b>Foto:</b> ${esc(p.ph.by)} · ${esc(p.ph.lic)} · <a href="${esc(p.ph.page)}" target="_blank" rel="noopener">${esc(p.ph.src)}</a>${p.ph.taxon&&norm(p.ph.taxon)!==norm(p.n)?` · muestra <i>${esc(p.ph.taxon)}</i>`:""}</p>`:""}</div>`];
+  const names=["Descripción","Ciclo",`Control (${opts.length})`,"Fuentes"];
+  const title=`<h2 id="ftitle">${esc(pestName(p))}</h2><div class="sub"><i>${esc(p.n)}</i> · ${p.k==="plaga"?"Plaga":"Enfermedad"} · ${esc(p.g)} · ${p.crops.map(k=>(CR[k]?CR[k].em+" ":"")+esc(k)).join(", ")}</div>`;
+  const head=p.ph?`<div class="fhero"><img src="${esc(p.ph.f)}" alt="Foto de ${esc(pestName(p))}"><div class="cap">${title}</div></div><p class="credit">📷 ${esc(p.ph.by)} · ${esc(p.ph.lic)} · <a href="${esc(p.ph.page)}" target="_blank" rel="noopener">${esc(p.ph.src)}</a>${p.ph.taxon&&norm(p.ph.taxon)!==norm(p.n)?` · foto de <i>${esc(p.ph.taxon)}</i> (referencia)`:""}</p>`:`<div class="fhead" style="--c:${c}"><span class="bc">${p.k==="plaga"?"🐛":"🍄"}</span><div>${title}</div></div>`;
+  return head+tabs(names,c)+`<div class="fbody" style="--c:${c}">${P[Math.min(st.ftab,P.length-1)]}</div>`;
+}
+function fichaNeed(crop,id){
+  const nut=D.nut[crop];const need=nut&&nut.needs.find(n=>n.id===id);if(!need)return "";
+  const prods=Object.entries(nut.uses).filter(([,ns])=>ns.includes(id)).map(([n])=>D.nutRaw.find(r=>r.n===n)).filter(Boolean);
+  const c="var(--m-crop)";
+  return `<div class="fhead" style="--c:${c}"><span class="bc">🌿</span><div><h2 id="ftitle">${esc(need.n)}</h2><div class="sub">${esc(need.c)} · ${CR[crop]?CR[crop].em:""} ${esc(crop)}</div></div></div>
+  <div class="fbody" style="--c:${c}"><div class="box"><h3>Insumos y para qué sirven (${prods.length})</h3>
+  <div class="ilist">${prods.map(icard).join("")}</div></div>
+  <p class="legal">Toca un insumo para ver cómo actúa, sus beneficios y cómo se mezcla. Sin dosis: sigue la etiqueta y el análisis de suelo, agua y hoja.</p></div>`;
+}
+
+/* ---------- Registro SENASA ---------- */
+const SEN=ia=>(D.senasa&&D.senasa.ia[ia.id])||null;
+const senFecha=()=>D.senasa?D.senasa.fecha.split("-").reverse().join("/"):"";
+const sciKey=n=>norm(String(n).replace(/\(.*?\)/g,"")).split(/\s+/).filter(Boolean);
+const senPest=(ia,crop,pn)=>{const x=SEN(ia);if(!x)return null;const c=x.crops[crop];if(!c)return {lvl:x.nat==="vig"?"mid0":x.nat};
+  const k=sciKey(pn);const gen=k.length<2||/^spp?\.?$/.test(k[1]);
+  const hit=c.sci.some(s=>{const z=sciKey(s);return z[0]===k[0]&&(gen||z[1]===k[1])});return {lvl:hit?"ok":"mid",np:c.np}};
+const senTag=(ia,crop,pn)=>{const r=senPest(ia,crop,pn);if(!r)return "";
+  return r.lvl==="ok"?`<span class="sen ok" title="Registrado en SENASA para esta ${pn?"plaga":"cultivo"} en ${esc(crop)}">✅ SENASA</span>`
+    :r.lvl==="mid"?`<span class="sen mid" title="Registrado en ${esc(crop)}, pero para otras plagas">🟡 ${esc(crop)}: otra plaga</span>`
+    :r.lvl==="mid0"?`<span class="sen no" title="Hay productos en Perú, pero ninguno registrado para ${esc(crop)}">⚠️ No registrado en ${esc(crop.toLowerCase())}</span>`
+    :`<span class="sen no">${r.lvl==="proh"?"🚫 Prohibido en Perú":r.lvl==="canc"?"❌ Registro cancelado":"❌ Sin registro en Perú"}</span>`};
+const senNat=ia=>{const x=SEN(ia);if(!x||x.nat==="vig")return "";return `<span class="sen no">${x.nat==="proh"?"🚫 Prohibido en Perú":x.nat==="canc"?"❌ Cancelado en Perú":"❌ Sin registro en Perú"}</span>`};
+function senBox(ia){
+  const x=SEN(ia);if(!x)return "";
+  const head=x.nat==="vig"?`<p>✅ <b>Tiene ${x.nv} producto${x.nv===1?"":"s"} con registro vigente en el Perú</b> (solo o en mezcla).</p>`
+    :x.nat==="proh"?`<div class="note warn">🚫 <b>Prohibido en el Perú.</b> No hay productos vigentes con este ingrediente activo.</div>`
+    :x.nat==="canc"?`<div class="note warn">❌ <b>Registro cancelado en el Perú.</b> No hay productos vigentes.</div>`
+    :`<div class="note warn">❌ <b>Sin registro como plaguicida agrícola en el Perú.</b> ${ia.n==="Fosfito de potasio"?"En el Perú los fosfitos se venden como fertilizantes, no como fungicidas registrados.":ia.n==="Bromuro de metilo"||ia.n==="Fluoruro de sulfurilo"||ia.n==="Fosfina (fosfuro de aluminio)"?"Los fumigantes de cuarentena siguen otra vía (tratamientos de SENASA para exportación).":"Puede ser una molécula nueva aún no registrada: no se puede usar legalmente en el Perú."}</div>`;
+  const rows=Object.keys(CR).map(c=>{const r=x.crops[c];
+    return `<div style="--c:${r?"#1a9a4a":"#c0392b"}"><b>${CR[c].em} ${esc(c)}</b><br>${r?`✅ Registrado · ${r.np} producto${r.np===1?"":"s"}<br><span class="small">Para:</span> ${r.sci.slice(0,8).map(z=>`<i>${esc(z)}</i>`).join(", ")}${r.sci.length>8?` y ${r.sci.length-8} más`:""}`:`⚠️ Sin registro para este cultivo`}</div>`}).join("");
+  return `<div class="box"><h3>📋 Registro en SENASA (Perú)</h3>${head}<div class="senrow">${rows}</div>
+  <p class="legal">Consulta del registro oficial SIGIA de SENASA del ${senFecha()}. Un producto registrado solo puede usarse en los cultivos y plagas de su etiqueta. <a href="${esc(D.senasa.src)}" target="_blank" rel="noopener">Verifica en SENASA</a> antes de aplicar.</p></div>`;
+}
+
+/* ---------- Nutrición general ---------- */
+const SYSC={macro:"#3f8f1c",secund:"#1f68c0",micro:"#c79a00",acond:"#7a5c3a",bio:"#0b8a8a",regul:"#9a3fb0"};
+const SYSN={macro:"Macronutrientes primarios",secund:"Macronutrientes secundarios",micro:"Micronutrientes",acond:"Acondicionadores de suelo y agua",bio:"Bioestimulantes",regul:"Reguladores de crecimiento"};
+const SEGN={fert:"Fertilizantes",bio:"Bioestimulantes",regul:"Reguladores"};
+const segOf=c=>{const y=(D.nutG[c]||{}).sys;return y==="bio"?"bio":y==="regul"?"regul":"fert"};
+const nutColor=c=>EL[c]?EL[c][1]:SYSC[(D.nutG[c]||{}).sys]||"var(--m-nut)";
+const TANK={"A":"Fertirriego: va en el <b>tanque A</b>, con el calcio.","B":"Fertirriego: va en el <b>tanque B</b>, con sulfatos y fosfatos. Nunca con el nitrato de calcio.","A o B":"Fertirriego: se puede poner en <b>cualquiera de los dos tanques</b>.","solo":"Aplícalo <b>solo</b> o revisa la compatibilidad en la etiqueta antes de mezclar.","aparte":"Se inyecta <b>aparte</b>, directo al agua de riego, con equipo de protección.","—":"Va <b>al suelo</b>, no en el tanque de fertirriego."};
+const icard=r=>`<button class="ncard" data-det="i:${esc(r.id)}" style="--c:${nutColor(r.c)}"><b>${esc(r.n)}</b><small>${esc(r.t)}</small><span class="tg"><span>${esc((D.nutG[r.c]||{}).n||r.c)}</span></span></button>`;
+function viewNutri(seg){
+  if(!SEGN[seg])seg="fert";const I=D.nutIntro||{};
+  const segs=`<div class="bar"><div class="seg" role="group" aria-label="Tipo de insumo">${Object.entries(SEGN).map(([k,l])=>`<button data-go="nutri/${k}" aria-pressed="${seg===k}" style="--c:var(--m-nut)">${l}</button>`).join("")}</div></div>`;
+  const cats=Object.entries(D.nutG).filter(([c])=>segOf(c)===seg);
+  const bySys={};cats.forEach(([c,g])=>(bySys[g.sys]=bySys[g.sys]||[]).push(c));
+  const groups=Object.entries(bySys).map(([y,cs])=>`<h3 class="ghead" style="color:${SYSC[y]}">${esc(SYSN[y]||y)}</h3>`+cs.map(c=>{const g=D.nutG[c];const rs=D.nutRaw.filter(r=>r.c===c);if(!rs.length)return "";
+    return `<div class="box" style="--c:${nutColor(c)};margin-top:10px"><h3>${esc(g.n)} <span class="small">(${rs.length})</span></h3><p>${esc(g.how)}</p><div class="ilist">${rs.map(icard).join("")}</div></div>`}).join("")).join("");
+  let top="";
+  if(seg==="fert"){const els=Object.keys(D.nutEl||{});
+    top=`<div class="sec-title"><h2>🔬 Los nutrientes de la planta</h2><small>Toca un elemento: para qué sirve, cómo se ve si falta y qué insumos lo aportan</small></div>
+    <div class="box" style="--c:var(--m-nut)">${mdHTML(I.fert)}</div>
+    <div class="gtiles" style="margin-top:12px">${els.map(e=>{const x=D.nutEl[e],g=D.nutG[e]||{},ph=(D.nutPh||{})[e];return `<button class="gtile eltile" data-det="e:${e}" style="--c:${nutColor(e)}" data-n="${e}">${ph?`<img class="ph" src="${esc(ph.f)}" alt="" loading="lazy">`:""}<span class="gc">${e}</span><span class="gn">${esc(g.n||e)}</span><span class="gx"><span class="pill">${esc(x.mob)}</span><span class="pill">${esc(g.sys==="macro"?"Macro":g.sys==="secund"?"Secundario":"Micro")}</span></span></button>`}).join("")}</div>
+    <div class="sec-title"><h2>🧪 Fertilizantes y enmiendas</h2><small>${D.nutRaw.filter(r=>segOf(r.c)==="fert").length} insumos · toca uno para ver su ficha</small></div>`;
+  }else if(seg==="bio"){
+    top=`<div class="sec-title"><h2>🌱 ¿Qué es un bioestimulante?</h2></div><div class="box" style="--c:var(--m-nut)">${mdHTML(I.bio)}</div>
+    <div class="sec-title"><h2>🧫 Categorías</h2><small>${D.nutRaw.filter(r=>segOf(r.c)==="bio").length} insumos · toca uno para ver su ficha</small></div>`;
+  }else{
+    top=`<div class="sec-title"><h2>⚗️ Reguladores de crecimiento</h2></div><div class="box" style="--c:#9a3fb0">${mdHTML(I.reg)}</div>
+    <div class="sec-title"><h2>Hormonas por grupo</h2><small>${D.nutRaw.filter(r=>segOf(r.c)==="regul").length} ingredientes activos</small></div>`;
+  }
+  const bottom=seg==="fert"?`<div class="sec-title"><h2>🛢️ Mezcla en el tanque</h2></div><div class="box" style="--c:var(--m-nut)">${mdHTML(I.tank)}</div>`
+    :seg==="bio"?`<div class="sec-title"><h2>📏 Antes de comprar: haz un ensayo</h2></div><div class="box" style="--c:var(--m-nut)">${mdHTML(I.eval)}</div>`:"";
+  return `<section class="gbanner" style="--c:var(--m-nut)"><div class="row"><span class="bc">💧</span><div><h2>Nutrición, bioestimulantes y reguladores</h2><p>Qué hace cada insumo dentro de la planta y qué beneficio da. Sin marcas ni dosis.</p></div></div></section>
+  ${segs}${top}${groups}${bottom}
+  <div class="box" style="margin-top:16px"><h3>📚 Fuentes</h3><ul class="blist">${(D.nutFu||[]).map(f=>`<li>${inl(f.replace(/(https?:\/\/\S+)/,"[enlace]($1)"))}</li>`).join("")}</ul></div>
+  <p class="legal" style="margin-top:12px">Material de estudio. La dosis depende del análisis de suelo, agua y hoja, del cultivo y de la etiqueta del producto registrado.</p>`;
+}
+function fichaInsumo(id){
+  const r=D.nutRaw.find(x=>x.id===id);if(!r)return "";const g=D.nutG[r.c]||{};const c=nutColor(r.c);const sg=segOf(r.c);
+  const crops=Object.entries(D.nut).filter(([,n])=>n.uses&&n.uses[r.n]).map(([k,n])=>`<p><b>${CR[k]?CR[k].em:""} ${esc(k)}:</b></p><div class="chips">${n.uses[r.n].map(i=>{const nd=n.needs.find(x=>x.id===i);return nd?`<button class="ichip" data-det="n:${esc(k)}:${esc(i)}" style="--c:var(--m-crop)">${esc(nd.n)}</button>`:""}).join("")}</div>`).join("");
+  return `<div class="fhead" style="--c:${c}"><span class="bc">${esc(r.c.length<3?r.c:sg==="bio"?"🌱":sg==="regul"?"⚗️":"🧪")}</span><div><h2 id="ftitle">${esc(r.n)}</h2><div class="sub">${esc(SEGN[sg])} · ${esc(g.n||"")} · ${esc(SYSN[g.sys]||"")}</div></div></div>
+  <div class="fbody" style="--c:${c}">
+  <div class="box"><h3>🎯 Para qué se usa</h3><p>${esc(r.t)}.</p></div>
+  <div class="box"><h3>🔬 Cómo actúa en la planta</h3><p>${esc(r.how)}</p>${g.how?`<p class="small">Grupo ${esc(g.n)}: ${esc(g.how)}</p>`:""}</div>
+  <div class="box"><h3>✅ Beneficios</h3><ul class="blist">${(r.ben||[]).map(b=>`<li>${esc(b)}</li>`).join("")}</ul>
+  ${sg==="bio"?`<p class="note">El beneficio de un bioestimulante <b>varía según el producto, el cultivo y el momento</b>. Funciona mejor antes o durante un estrés. Compruébalo con un ensayo con testigo.</p>`:""}</div>
+  <div class="box"><h3>💧 Cómo se aplica</h3><p>${esc(r.mov)}.</p><p>${TANK[r.tank]||""}</p>${r.note?`<p class="note">⚠️ ${esc(r.note)}</p>`:""}</div>
+  ${crops?`<div class="box"><h3>🌱 En los cultivos del vademécum</h3><p class="small">Toca una necesidad para ver los demás insumos que la cubren.</p>${crops}</div>`:""}
+  ${sg==="regul"?`<p class="note">Es un <b>regulador de crecimiento</b>: legalmente es un plaguicida. Necesita registro en SENASA para el cultivo y tiene LMR en el mercado de destino.</p>`:""}
+  <p class="legal">Sin marcas ni dosis. Sigue la etiqueta del producto registrado y el análisis de suelo, agua y hoja.</p></div>`;
+}
+function fichaEl(e){
+  const x=(D.nutEl||{})[e];if(!x)return "";const g=D.nutG[e]||{};const c=nutColor(e);const ph=(D.nutPh||{})[e];
+  const rs=D.nutRaw.filter(r=>r.c===e);
+  const dx=Object.entries(D.nutDx||{}).flatMap(([k,v])=>(v.dx||[]).filter(d=>d.el.includes(e)).map(d=>`<li>${CR[k]?CR[k].em:""} <b>${esc(k)}:</b> ${inl(d.s)}</li>`));
+  return (ph?`<div class="fhero"><img src="${esc(ph.f)}" alt="Síntoma de falta de ${esc((g.n||e).toLowerCase())}"><div class="cap"><h2 id="ftitle">${esc(g.n||e)} (${e})</h2><div class="sub">${esc(x.mob)} · ${esc(SYSN[g.sys]||"")}</div></div></div><p class="credit">📷 Falta de ${esc((g.n||e).toLowerCase())} en ${esc(ph.host)} (referencia) · ${esc(ph.by)} · ${esc(ph.lic)} · <a href="${esc(ph.page)}" target="_blank" rel="noopener">${esc(ph.src)}</a></p>`
+    :`<div class="fhead" style="--c:${c}"><span class="bc">${e}</span><div><h2 id="ftitle">${esc(g.n||e)}</h2><div class="sub">${esc(x.mob)} · ${esc(SYSN[g.sys]||"")}</div></div></div>`)+
+  `<div class="fbody" style="--c:${c}">
+  <div class="box"><h3>🎯 Para qué sirve</h3><p><b>${esc(x.f)}.</b> ${esc(g.how||"")}</p></div>
+  <div class="box"><h3>🩺 Cómo se ve si falta</h3><p>${esc(x.def)}</p><p class="small">${x.mob==="Móvil"?"Es móvil: la planta lo saca de las hojas viejas, por eso el síntoma aparece abajo.":"Es inmóvil: no se redistribuye, por eso el síntoma aparece en hojas nuevas, brotes y frutos."}</p>
+  ${dx.length?`<h4>En los cultivos del vademécum</h4><ul class="blist">${dx.join("")}</ul>`:""}</div>
+  ${x.exc&&x.exc!=="—"?`<div class="box"><h3>⚠️ Exceso o cuidado</h3><p>${esc(x.exc)}</p></div>`:""}
+  ${rs.length?`<div class="box"><h3>🧪 Insumos que lo aportan (${rs.length})</h3><div class="ilist">${rs.map(icard).join("")}</div></div>`:""}
+  <p class="legal">Confirma siempre con un análisis foliar y de suelo: varios síntomas se parecen entre sí.</p></div>`;
+}
+
+/* ---------- render ---------- */
+function route(){
+  if(!D)return;const {path,det}=parse();const v=path[0]||"";
+  document.querySelectorAll(".tab").forEach(b=>{const t=b.dataset.go.split("/")[0];b.setAttribute("aria-current",String(t===v||(v==="cultivo"&&t==="cultivo")))});
+  const html=v==="ia"?viewIA(path[1]==="frac"?"frac":"irac",path[2]):v==="cultivo"?viewCrop(path[1],path[2]):v==="plagas"?viewPests():v==="nutri"?viewNutri(path[1]):viewHome();
+  const view=$("#view");const same=view.dataset.path===path.join("/");
+  view.innerHTML=html;view.dataset.path=path.join("/");
+  if(!same&&!det)window.scrollTo({top:0});
+  renderDet(det);
+}
+function renderDet(det){
+  const sh=$("#sheet");
+  if(!det){if(!sh.hidden){sh.hidden=true;document.documentElement.style.overflow=""}return}
+  let html="";
+  if(det.startsWith("p:")){const p=pestBy(det.slice(2));if(p)html=fichaPest(p)}
+  else if(det.startsWith("n:")){const [,crop,id]=det.split(":");html=fichaNeed(crop,id)}
+  else if(det.startsWith("i:"))html=fichaInsumo(det.slice(2));
+  else if(det.startsWith("e:"))html=fichaEl(det.slice(2));
+  else{const ia=byId(det);if(ia)html=fichaIA(ia)}
+  if(!html){sh.hidden=true;return}
+  const ps=$("#pscroll");const wasOpen=!sh.hidden&&ps.dataset.det===det;const top=ps.scrollTop;
+  ps.innerHTML=html;ps.dataset.det=det;
+  if(sh.hidden){sh.hidden=false;document.documentElement.style.overflow="hidden";ps.scrollTop=0;sh.querySelector(".close").focus({preventScroll:true})}
+  else if(wasOpen)ps.scrollTop=top;else ps.scrollTop=0;
+}
+function rerenderDet(){const {det}=parse();renderDet(det);}
+window.addEventListener("hashchange",route);
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,[data-close]");if(!t)return;
+  if(t.dataset.close){closeDet();return}
+  if(t.dataset.go!==undefined){st.q="";go(t.dataset.go,"");return}
+  if(t.dataset.go2){const p=t.dataset.go2;history.replaceState(null,"","#"+curPath());go(p,"");return}
+  if(t.dataset.det){const id=t.dataset.det;const inSheet=!!t.closest("#sheet");st.ftab=0;st.last="";st.fcrop="";
+    if(inSheet){location.replace("#"+curPath()+"~"+id)}else{history.replaceState(history.state,"");location.hash="#"+curPath()+"~"+id;history.replaceState({opened:1},"")}return}
+  if(t.dataset.ftab!==undefined){st.ftab=+t.dataset.ftab;rerenderDet();$("#pscroll").scrollTop=Math.min($("#pscroll").scrollTop,$(".ftabs")?$(".ftabs").offsetTop:0);return}
+  if(t.dataset.fcrop){st.fcrop=t.dataset.fcrop;rerenderDet();return}
+  if(t.dataset.lastgo){st.last=$("#last").value;rerenderDet();return}
+  if(t.dataset.lastpick){st.last=t.dataset.lastpick;rerenderDet();return}
+  if(t.dataset.pk!==undefined){st.pk=t.dataset.pk;route();return}
+  if(t.dataset.pc!==undefined){st.pc=t.dataset.pc;route();return}
+});
+document.addEventListener("input",e=>{
+  const id=e.target.id;
+  if(id==="q"||id==="pq"){st[id]=e.target.value;const pos=e.target.selectionStart;route();const i=$("#"+id);if(i){i.focus();i.setSelectionRange(pos,pos)}}
+  if(id==="gq"){st.gq=e.target.value;gsearch(st.gq)}
+  if(id==="last"&&e.target.list&&[...e.target.list.options].some(o=>o.value===e.target.value)){st.last=e.target.value;rerenderDet()}
+});
+document.addEventListener("change",e=>{if(e.target.id==="last"&&e.target.value!==st.last){st.last=e.target.value;rerenderDet()}});
+document.addEventListener("keydown",e=>{if(e.target.id==="last"&&e.key==="Enter"){st.last=e.target.value;rerenderDet()}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#sheet").hidden)closeDet()});
+$("#theme").addEventListener("click",()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.dataset.theme=dark?"light":"dark";try{localStorage.setItem("ias-theme",r.dataset.theme)}catch(_){}});
+try{const t=localStorage.getItem("ias-theme");if(t)document.documentElement.dataset.theme=t}catch(_){}
+
+
+fetch("data.json").then(r=>r.json()).then(j=>{D=j;route()}).catch(err=>{$("#view").innerHTML=`<p class="empty">No se pudieron cargar los datos (${esc(err.message)}).</p>`});
+}
+</script>
+</body>
+</html>
