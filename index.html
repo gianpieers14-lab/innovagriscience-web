@@ -772,14 +772,32 @@ function doScroll(id){
 }
 
 
-/* === Envío del formulario de cotización al correo (Netlify Forms vía AJAX) === */
+/* === Envío del formulario de cotización al correo (Web3Forms) === */
+/* Clave pública de Web3Forms: se obtiene gratis en web3forms.com con el correo que recibirá las cotizaciones */
+var WEB3FORMS_KEY = '488e12b0-2a0d-403d-94a5-36abe0defa64';
 function enviarCotizacion(e){
   e.preventDefault();
-  var form = e.target;
-  var datos = new URLSearchParams(new FormData(form)).toString();
-  fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:datos})
-    .then(function(){ alert('¡Solicitud enviada! Nos pondremos en contacto pronto.'); form.reset(); })
-    .catch(function(){ alert('Hubo un problema al enviar. Por favor escríbanos a informacion@innovagriscience.com'); });
+  var form = e.target, btn = form.querySelector('[type=submit]');
+  var fallo = function(){
+    if (confirm('No se pudo enviar la solicitud por la web. ¿Desea enviarla por WhatsApp?')) enviarWhatsApp();
+  };
+  if (!WEB3FORMS_KEY) { fallo(); return false; }
+  var fd = new FormData(form);
+  if (fd.get('bot-field')) return false;
+  fd.delete('bot-field'); fd.delete('form-name');
+  fd.append('access_key', WEB3FORMS_KEY);
+  fd.append('subject', 'Nueva cotización web: ' + (fd.get('tipo_ensayo') || 'ensayo') + ' · ' + (fd.get('nombre') || ''));
+  fd.append('from_name', 'Web INNOVAGRISCIENCE');
+  if (fd.get('email')) fd.append('replyto', fd.get('email'));
+  if (btn) { btn.disabled = true; btn.dataset.t = btn.textContent; btn.textContent = 'Enviando…'; }
+  fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Accept':'application/json'}, body:fd})
+    .then(function(r){ return r.json().then(function(j){ return r.ok && j.success; }); })
+    .then(function(ok){
+      if (ok) { alert('¡Solicitud enviada! Nos pondremos en contacto pronto.'); form.reset(); }
+      else fallo();
+    })
+    .catch(fallo)
+    .then(function(){ if (btn) { btn.disabled = false; btn.textContent = btn.dataset.t; } });
   return false;
 }
 
