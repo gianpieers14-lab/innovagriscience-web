@@ -54,6 +54,13 @@ img{display:block;max-width:100%}
 /* ---- Barra superior ---- */
 .top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:14px;min-height:62px}
+.sitebar{background:#0f5f5e;color:#fff;font:600 13px/1.2 var(--f-body)}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:34px;padding-top:3px;padding-bottom:3px}
+.sitebar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;padding:6px 4px;border-radius:8px}
+.sitebar a:hover{text-decoration:underline}
+.sitebar a.cta{background:#01963a;padding:6px 12px;border-radius:999px;font-weight:700}
+.sitebar a.cta:hover{text-decoration:none;filter:brightness(1.1)}
+@media (max-width:520px){.sitebar{font-size:12px}.sitebar .full{display:none}}
 .brand{display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;text-align:left}
 .brand .logo{height:38px;width:auto;background:#fff;border-radius:8px;padding:2px 6px}
 .brand b{font:900 17px/1.05 var(--f-display);color:var(--brand)}
@@ -341,6 +348,10 @@ footer b{color:var(--ink)}
 </head>
 <body>
 <header class="top">
+  <div class="sitebar"><div class="wrap">
+    <a href="/" aria-label="Volver a la página de Innovagri Science">← Volver a <span class="full">la página de&nbsp;</span>Innovagri Science</a>
+    <a class="cta" href="/#cotizacion">Solicitar cotización</a>
+  </div></div>
   <div class="wrap">
     <button class="brand" data-go="" aria-label="Ir al inicio">
       <img class="logo" src="logo-ias.png" alt="Innovagri Science (IAS)">

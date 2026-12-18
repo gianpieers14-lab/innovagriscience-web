@@ -806,5 +806,7 @@ function enviarWhatsApp(){
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
 <script src="/blog-render.js"></script>
 <script src="/extra-pages.js"></script>
+<script>/* Enlace directo a cotización desde el vademécum */
+window.addEventListener('load',function(){if(location.hash==='#cotizacion'&&typeof showPage==='function'){showPage('contact');history.replaceState(null,'',location.pathname);}});</script>
 </body>
 </html>
