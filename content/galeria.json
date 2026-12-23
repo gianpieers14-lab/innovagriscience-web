@@ -38,6 +38,58 @@
           "imagen": "/images/galeria/planococcus-citri-8.jpg",
           "titulo": "Ninfas — Planococcus citri",
           "descripcion": "Colonia de diferentes estadios ninfales."
+        },
+        {
+          "imagen": "/images/galeria/planococcus-citri-9.jpg",
+          "titulo": "Hembras adultas — Planococcus citri",
+          "descripcion": "Hembras adultas con ninfas alrededor."
+        },
+        {
+          "imagen": "/images/galeria/planococcus-citri-10.jpg",
+          "titulo": "Ninfas I y II — Planococcus citri",
+          "descripcion": "Ninfas de primer y segundo estadio."
+        }
+      ]
+    },
+    {
+      "especie": "Planococcus ficus",
+      "comun": "Chanchito blanco de la vid",
+      "fotos": [
+        {
+          "imagen": "/images/galeria/planococcus-ficus-1.jpg",
+          "titulo": "Colonia — Planococcus ficus",
+          "descripcion": "Hembras adultas y ninfas."
+        },
+        {
+          "imagen": "/images/galeria/planococcus-ficus-2.jpg",
+          "titulo": "Ninfas — Planococcus ficus",
+          "descripcion": "Ninfas de estadios 1, 2 y 3."
+        }
+      ]
+    },
+    {
+      "especie": "Ferrisia virgata",
+      "comun": "Cochinilla rayada",
+      "fotos": [
+        {
+          "imagen": "/images/galeria/ferrisia-virgata-1.jpg",
+          "titulo": "Hembra adulta — Ferrisia virgata",
+          "descripcion": "Cera blanca y filamentos caudales largos."
+        },
+        {
+          "imagen": "/images/galeria/ferrisia-virgata-2.jpg",
+          "titulo": "Hembra adulta — Ferrisia virgata",
+          "descripcion": "Vista lateral con filamentos cerosos."
+        },
+        {
+          "imagen": "/images/galeria/ferrisia-virgata-3.jpg",
+          "titulo": "Adultos — Ferrisia virgata",
+          "descripcion": "Sobre tallo verde."
+        },
+        {
+          "imagen": "/images/galeria/ferrisia-virgata-4.jpg",
+          "titulo": "Ninfa I — Ferrisia virgata",
+          "descripcion": "Ninfa de primer estadio sobre hoja."
         }
       ]
     },
@@ -136,6 +188,140 @@
         {
           "imagen": "/images/galeria/tetranychus-urticae-6.jpg",
           "titulo": "Dispersión — Tetranychus urticae"
+        }
+      ]
+    },
+    {
+      "especie": "Ceratitis capitata",
+      "comun": "Mosca del Mediterráneo",
+      "fotos": [
+        {
+          "imagen": "/images/galeria/ceratitis-capitata-1.jpg",
+          "titulo": "Adulto — Ceratitis capitata",
+          "descripcion": "Vista lateral."
+        },
+        {
+          "imagen": "/images/galeria/ceratitis-capitata-2.jpg",
+          "titulo": "Adulto — Ceratitis capitata",
+          "descripcion": "Vista frontal con alas abiertas."
+        },
+        {
+          "imagen": "/images/galeria/ceratitis-capitata-3.jpg",
+          "titulo": "Adulto — Ceratitis capitata",
+          "descripcion": "Vista lateral, perfil izquierdo."
+        },
+        {
+          "imagen": "/images/galeria/ceratitis-capitata-4.jpg",
+          "titulo": "Adultos — Ceratitis capitata",
+          "descripcion": "Dos adultos, vista dorsal."
+        },
+        {
+          "imagen": "/images/galeria/ceratitis-capitata-5.jpg",
+          "titulo": "Adultos — Ceratitis capitata",
+          "descripcion": "Dos adultos sobre superficie."
+        }
+      ]
+    },
+    {
+      "especie": "Panonychus citri",
+      "comun": "Arañita roja de los cítricos",
+      "fotos": [
+        {
+          "imagen": "/images/galeria/acaro-rojo-1.jpg",
+          "titulo": "Adulto y huevo — Panonychus citri",
+          "descripcion": "Hembra adulta junto a un huevo."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-2.jpg",
+          "titulo": "Adulto — Panonychus citri",
+          "descripcion": "Vista lateral con setas."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-3.jpg",
+          "titulo": "Huevo — Panonychus citri",
+          "descripcion": "Huevo con pedicelo."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-4.jpg",
+          "titulo": "Adulto y huevos — Panonychus citri",
+          "descripcion": "Sobre el haz de la hoja."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-5.jpg",
+          "titulo": "Adulto y huevos — Panonychus citri",
+          "descripcion": "Detalle macro."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-6.jpg",
+          "titulo": "Huevo — Panonychus citri",
+          "descripcion": "Detalle macro."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-7.jpg",
+          "titulo": "Ninfa y huevo — Panonychus citri",
+          "descripcion": "Sobre la hoja."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-8.jpg",
+          "titulo": "Ninfa — Panonychus citri",
+          "descripcion": "Ninfas sobre la hoja."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-9.jpg",
+          "titulo": "Adulto — Panonychus citri",
+          "descripcion": "Vista lateral."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-10.jpg",
+          "titulo": "Huevos — Panonychus citri",
+          "descripcion": "Huevos con pedicelo."
+        },
+        {
+          "imagen": "/images/galeria/acaro-rojo-11.jpg",
+          "titulo": "Adulto y huevos — Panonychus citri",
+          "descripcion": "Colonia sobre la hoja."
+        }
+      ]
+    },
+    {
+      "especie": "Cunaxidae",
+      "comun": "Ácaro depredador en palto",
+      "fotos": [
+        {
+          "imagen": "/images/galeria/cunaxidae-palto-1.jpg",
+          "titulo": "Cunaxidae sobre Oligonychus punicae",
+          "descripcion": "Ácaro depredador alimentándose del ácaro marrón del palto."
+        },
+        {
+          "imagen": "/images/galeria/cunaxidae-palto-2.jpg",
+          "titulo": "Ácaro depredador — Cunaxidae",
+          "descripcion": "En hoja de palto."
+        }
+      ]
+    },
+    {
+      "especie": "Hormigas",
+      "comun": "Mutualismo con chanchito blanco",
+      "fotos": [
+        {
+          "imagen": "/images/galeria/hormigas-1.jpg",
+          "titulo": "Hormigas y Planococcus citri",
+          "descripcion": "Alimentándose de las secreciones azucaradas del chanchito."
+        },
+        {
+          "imagen": "/images/galeria/hormigas-2.jpg",
+          "titulo": "Hormigas y Planococcus citri",
+          "descripcion": "Alimentándose de secreciones azucaradas."
+        },
+        {
+          "imagen": "/images/galeria/hormigas-3.jpg",
+          "titulo": "Hormigas protegiendo a Planococcus citri",
+          "descripcion": "Relación de mutualismo hormiga–chanchito."
+        },
+        {
+          "imagen": "/images/galeria/hormigas-4.jpg",
+          "titulo": "Hormigas protegiendo a Planococcus citri",
+          "descripcion": "Sobre corteza."
         }
       ]
     }
